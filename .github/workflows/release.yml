@@ -1,0 +1,53 @@
+name: Publicar libro (PDF y EPUB)
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  PANDOC_VERSION: "3.6.4"
+  EPUBCHECK_VERSION: "5.2.1"
+
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar Pandoc y dependencias de WeasyPrint
+        run: |
+          wget -q "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-1-amd64.deb"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq "./pandoc-${PANDOC_VERSION}-1-amd64.deb" libpango-1.0-0 libpangoft2-1.0-0 fonts-noto-core
+          pip install -r requirements-book.txt
+      - name: Generar EPUB y PDF
+        run: scripts/build-book.sh all
+        env:
+          VERSION: ${{ github.ref_name }}
+      - name: Validar EPUB (epubcheck)
+        continue-on-error: true
+        run: |
+          wget -q "https://github.com/w3c/epubcheck/releases/download/v${EPUBCHECK_VERSION}/epubcheck-${EPUBCHECK_VERSION}.zip"
+          unzip -q "epubcheck-${EPUBCHECK_VERSION}.zip"
+          java -jar "epubcheck-${EPUBCHECK_VERSION}/epubcheck.jar" dist/mas-carbono-menos-silicio.epub
+      - uses: actions/upload-artifact@v4
+        with:
+          name: libro-${{ github.ref_name }}
+          path: dist/*
+      - name: Adjuntar a la Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/mas-carbono-menos-silicio.pdf
+            dist/mas-carbono-menos-silicio.epub
+          generate_release_notes: true

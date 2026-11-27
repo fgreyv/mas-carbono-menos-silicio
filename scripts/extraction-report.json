@@ -1,0 +1,524 @@
+{
+  "pages": 403,
+  "figures": [
+    {
+      "page_pdf": 15,
+      "file": "fig-001-p015.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 40,
+      "file": "fig-002-p040.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 41,
+      "file": "fig-003-p041.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 79,
+      "file": "fig-004-p079.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 83,
+      "file": "fig-005-p083.png",
+      "kind": "vector (renderizado)"
+    },
+    {
+      "page_pdf": 108,
+      "file": "fig-006-p108.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 119,
+      "file": "fig-007-p119.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 121,
+      "file": "fig-008-p121.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 139,
+      "file": "fig-009-p139.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 142,
+      "file": "fig-010-p142.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 153,
+      "file": "fig-011-p153.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 155,
+      "file": "fig-012-p155.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 157,
+      "file": "fig-013-p157.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 159,
+      "file": "fig-014-p159.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 160,
+      "file": "fig-015-p160.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 177,
+      "file": "fig-016-p177.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 178,
+      "file": "fig-017-p178.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 178,
+      "file": "fig-018-p178.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 228,
+      "file": "fig-019-p228.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 237,
+      "file": "fig-020-p237.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 237,
+      "file": "fig-021-p237.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 278,
+      "file": "fig-022-p278.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 280,
+      "file": "fig-023-p280.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 283,
+      "file": "fig-024-p283.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 290,
+      "file": "fig-025-p290.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 302,
+      "file": "fig-026-p302.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 302,
+      "file": "fig-027-p302.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 305,
+      "file": "fig-028-p305.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 346,
+      "file": "fig-029-p346.png",
+      "kind": "raster"
+    },
+    {
+      "page_pdf": 403,
+      "file": "fig-030-p403.png",
+      "kind": "raster"
+    }
+  ],
+  "tables": [
+    {
+      "page_pdf": 77,
+      "rows": 6,
+      "cols": 3
+    },
+    {
+      "page_pdf": 91,
+      "rows": 5,
+      "cols": 3
+    },
+    {
+      "page_pdf": 107,
+      "rows": 6,
+      "cols": 3
+    },
+    {
+      "page_pdf": 163,
+      "rows": 21,
+      "cols": 4
+    },
+    {
+      "page_pdf": 293,
+      "rows": 2,
+      "cols": 3
+    },
+    {
+      "page_pdf": 294,
+      "rows": 3,
+      "cols": 3
+    },
+    {
+      "page_pdf": 336,
+      "rows": 5,
+      "cols": 3
+    },
+    {
+      "page_pdf": 337,
+      "rows": 3,
+      "cols": 3
+    },
+    {
+      "page_pdf": 338,
+      "rows": 5,
+      "cols": 3
+    },
+    {
+      "page_pdf": 339,
+      "rows": 1,
+      "cols": 3
+    },
+    {
+      "page_pdf": 349,
+      "rows": 8,
+      "cols": 3
+    }
+  ],
+  "unknown_sup": [
+    {
+      "file": "00-introduccion.md",
+      "num": "3",
+      "page_pdf": 56
+    },
+    {
+      "file": "00-introduccion.md",
+      "num": "7",
+      "page_pdf": 56
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "7",
+      "page_pdf": 138
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "3",
+      "page_pdf": 138
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "4",
+      "page_pdf": 139
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "7",
+      "page_pdf": 142
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "3",
+      "page_pdf": 142
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "4",
+      "page_pdf": 146
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "5",
+      "page_pdf": 146
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "6",
+      "page_pdf": 147
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "num": "7",
+      "page_pdf": 147
+    },
+    {
+      "file": "02-entendimiento-complejo.md",
+      "num": "120",
+      "page_pdf": 180
+    },
+    {
+      "file": "02-entendimiento-complejo.md",
+      "num": "170",
+      "page_pdf": 180
+    },
+    {
+      "file": "03-ciencias-de-la-complejidad.md",
+      "num": "7",
+      "page_pdf": 267
+    },
+    {
+      "file": "03-ciencias-de-la-complejidad.md",
+      "num": "7",
+      "page_pdf": 269
+    },
+    {
+      "file": "03-ciencias-de-la-complejidad.md",
+      "num": "7",
+      "page_pdf": 272
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "7",
+      "page_pdf": 310
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "3",
+      "page_pdf": 311
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "3",
+      "page_pdf": 312
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "7",
+      "page_pdf": 312
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "4",
+      "page_pdf": 312
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "5",
+      "page_pdf": 313
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "6",
+      "page_pdf": 313
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "7",
+      "page_pdf": 313
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "3",
+      "page_pdf": 314
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "4",
+      "page_pdf": 314
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "5",
+      "page_pdf": 317
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "5",
+      "page_pdf": 320
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "5",
+      "page_pdf": 323
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "6",
+      "page_pdf": 323
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "6",
+      "page_pdf": 326
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "7",
+      "page_pdf": 329
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "6",
+      "page_pdf": 329
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "7",
+      "page_pdf": 333
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "3",
+      "page_pdf": 334
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "7",
+      "page_pdf": 334
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "3",
+      "page_pdf": 335
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "7",
+      "page_pdf": 335
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "5",
+      "page_pdf": 335
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "4",
+      "page_pdf": 335
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "6",
+      "page_pdf": 335
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "num": "5",
+      "page_pdf": 336
+    }
+  ],
+  "chapters": [
+    {
+      "file": "preliminares/ornitorrinco-labs.md",
+      "nav": "Sobre 0rnitorrinco Labs",
+      "title": "Sobre 0rnitorrinco Labs",
+      "start_page_pdf": 8,
+      "start_page_book": 7,
+      "words": 86
+    },
+    {
+      "file": "preliminares/agradecimientos.md",
+      "nav": "Agradecimientos",
+      "title": "AGRADECIMIENTOS",
+      "start_page_pdf": 9,
+      "start_page_book": 8,
+      "words": 634
+    },
+    {
+      "file": "preliminares/sobre-este-libro.md",
+      "nav": "Sobre este libro",
+      "title": "SOBRE ESTE LIBRO",
+      "start_page_pdf": 11,
+      "start_page_book": 10,
+      "words": 1529
+    },
+    {
+      "file": "preliminares/sobre-el-autor.md",
+      "nav": "Sobre el autor",
+      "title": "Sobre el Autor",
+      "start_page_pdf": 16,
+      "start_page_book": 15,
+      "words": 453
+    },
+    {
+      "file": "00-introduccion.md",
+      "nav": "Introducción",
+      "title": "INTRODUCCION: EL OTRO CONTEXTO DEL FENOMENO",
+      "start_page_pdf": 19,
+      "start_page_book": 18,
+      "words": 13194
+    },
+    {
+      "file": "01-ideas-fundamentales.md",
+      "nav": "1. Ideas fundamentales",
+      "title": "CAPITULO 1: IDEAS FUNDAMENTALES",
+      "start_page_pdf": 60,
+      "start_page_book": 59,
+      "words": 27240
+    },
+    {
+      "file": "02-entendimiento-complejo.md",
+      "nav": "2. Hacia un entendimiento complejo",
+      "title": "CAPITULO 2: HACIA UN ENTENDIMIENTO COMPLEJO DEL FENOMENO DE LA CIBERSEGURIDAD – Marco Teórico 1",
+      "start_page_pdf": 148,
+      "start_page_book": 147,
+      "words": 23667
+    },
+    {
+      "file": "03-ciencias-de-la-complejidad.md",
+      "nav": "3. Ciencias de la complejidad en Kolm3na",
+      "title": "CAPITULO 3: CIENCIAS DE LA COMPLEJIDAD EN MODELO KOLM3NA – Marco Teórico 2",
+      "start_page_pdf": 226,
+      "start_page_book": 225,
+      "words": 23399
+    },
+    {
+      "file": "04-modelo-kolm3na.md",
+      "nav": "4. Modelo Kolm3na",
+      "title": "CAPITULO 4: MODELO KOLM3NA",
+      "start_page_pdf": 305,
+      "start_page_book": 304,
+      "words": 8233
+    },
+    {
+      "file": "05-agentes-de-ia.md",
+      "nav": "5. Agentes de IA en ciberseguridad",
+      "title": "CAPITULO 5: AGENTES DE INTELIGENCIA ARTIFICIAL EN CIBERSEGURIDAD",
+      "start_page_pdf": 340,
+      "start_page_book": 339,
+      "words": 5231
+    },
+    {
+      "file": "06-conclusiones.md",
+      "nav": "Conclusiones",
+      "title": "CONCLUSIONES CUADERNO UNO",
+      "start_page_pdf": 358,
+      "start_page_book": 357,
+      "words": 523
+    },
+    {
+      "file": "bibliografia.md",
+      "nav": "Bibliografía",
+      "title": "BIBLIOGRAFÍA",
+      "start_page_pdf": 360,
+      "start_page_book": 359,
+      "words": 11321
+    }
+  ],
+  "footnotes_total": 45,
+  "footnotes_unreferenced": []
+}

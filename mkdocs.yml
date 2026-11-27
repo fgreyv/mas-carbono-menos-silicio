@@ -1,0 +1,119 @@
+site_name: Más Carbono, Menos Silicio
+site_description: >-
+  Cuaderno uno · Modelo Kolm3na: modelo integral cultural (táctico/estratégico) para la
+  construcción y maduración de la ciberseguridad y la ciber resiliencia organizacional compleja.
+site_author: Freddy V. Grey
+site_url: https://fgreyv.github.io/mas-carbono-menos-silicio/
+repo_url: https://github.com/fgreyv/mas-carbono-menos-silicio
+repo_name: fgreyv/mas-carbono-menos-silicio
+edit_uri: edit/main/docs/
+copyright: >-
+  Copyright &copy; 2025 Freddy V. Grey · ISBN 978-3-8852-0741-8 ·
+  <a href="https://fgreyv.github.io/mas-carbono-menos-silicio/creditos/">Créditos y licencia</a>
+
+theme:
+  name: material
+  language: es
+  logo: assets/img/favicon.png
+  favicon: assets/img/favicon.png
+  icon:
+    repo: fontawesome/brands/github
+  font:
+    text: Source Serif 4
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: Cambiar a modo claro
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: amber
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: amber
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Usar preferencia del sistema
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.action.edit
+    - content.footnote.tooltips
+    - content.tooltips
+
+plugins:
+  - search:
+      lang: es
+  - privacy:
+      enabled: !ENV [CI, false]
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Enlace a esta sección
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.magiclink
+  - pymdownx.superfences
+  - pymdownx.smartsymbols
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/freddygrey
+      name: Freddy V. Grey en LinkedIn
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/FreddyGrey
+      name: "@FreddyGrey en X"
+    - icon: fontawesome/brands/github
+      link: https://github.com/fgreyv
+      name: fgreyv en GitHub
+
+nav:
+  - Inicio: index.md
+  - Preliminares:
+      - Créditos y licencia: creditos.md
+      - Sobre 0rnitorrinco Labs: preliminares/ornitorrinco-labs.md
+      - Agradecimientos: preliminares/agradecimientos.md
+      - Sobre este libro: preliminares/sobre-este-libro.md
+      - Sobre el autor: preliminares/sobre-el-autor.md
+  - Libro:
+      - Introducción: 00-introduccion.md
+      - 1. Ideas fundamentales: 01-ideas-fundamentales.md
+      - 2. Hacia un entendimiento complejo: 02-entendimiento-complejo.md
+      - 3. Ciencias de la complejidad en Kolm3na: 03-ciencias-de-la-complejidad.md
+      - 4. Modelo Kolm3na: 04-modelo-kolm3na.md
+      - 5. Agentes de IA en ciberseguridad: 05-agentes-de-ia.md
+      - Conclusiones: 06-conclusiones.md
+  - Bibliografía: bibliografia.md
+  - Cómo citar: como-citar.md

@@ -1,0 +1,3 @@
+# Solo para re-extraer el texto desde el PDF original (scripts/extract_pdf.py)
+pymupdf==2.2
+pillow==13.0.0

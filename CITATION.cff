@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Si utilizas esta obra, por favor cítala como se indica a continuación."
+title: "Más Carbono, Menos Silicio. Cuaderno uno: Modelo Kolm3na"
+abstract: >-
+  Ensayo científico sobre la construcción y maduración de la ciberseguridad y la
+  ciber resiliencia organizacional compleja, inspirado en modelos biológicos, la
+  biología-cultural y las ciencias de la complejidad. Presenta el modelo Kolm3na,
+  un plan estratégico y táctico de siete fases fundamentado en cuatro capacidades:
+  conservación, robustez, adaptación y antifragilidad.
+type: book
+authors:
+  - family-names: Grey
+    given-names: Freddy V.
+date-released: 2025-08-22
+version: "1.0.0"
+identifiers:
+  - type: other
+    value: "ISBN 978-3-8852-0741-8"
+    description: ISBN de la edición original
+repository-code: "https://github.com/fgreyv/mas-carbono-menos-silicio"
+url: "https://fgreyv.github.io/mas-carbono-menos-silicio/"
+keywords:
+  - ciberseguridad
+  - ciber resiliencia
+  - gestión del riesgo
+  - ciencias de la complejidad
+  - sistemas adaptativos complejos
+  - antifragilidad
+  - biología-cultural
+  - Kolm3na
+license: CC-BY-NC-ND-4.0
+preferred-citation:
+  type: book
+  title: "Más Carbono, Menos Silicio. Cuaderno uno: Modelo Kolm3na - Modelo Integral cultural (táctico/estratégico) para la Construcción y Maduración de la Ciberseguridad y Ciber Resiliencia Organizacional Compleja"
+  authors:
+    - family-names: Grey
+      given-names: Freddy V.
+  year: 2025
+  publisher:
+    name: "Publicado de forma independiente"
+  isbn: "978-3-8852-0741-8"
+  languages: [es]

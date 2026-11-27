@@ -1,0 +1,62 @@
+name: "📝 Errata"
+description: "Reporta un error de texto, una referencia o una diferencia con el PDF original."
+title: "[Errata] "
+labels: ["errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por ayudar a mejorar la edición digital! Indica dónde está el error lo más preciso posible.
+  - type: dropdown
+    id: capitulo
+    attributes:
+      label: Capítulo
+      options:
+        - Preliminares (créditos, agradecimientos, sobre este libro, sobre el autor)
+        - "Introducción: el otro contexto del fenómeno"
+        - "Capítulo 1: Ideas fundamentales"
+        - "Capítulo 2: Hacia un entendimiento complejo (Marco Teórico 1)"
+        - "Capítulo 3: Ciencias de la complejidad en Kolm3na (Marco Teórico 2)"
+        - "Capítulo 4: Modelo Kolm3na"
+        - "Capítulo 5: Agentes de IA en ciberseguridad"
+        - Conclusiones
+        - Bibliografía
+    validations:
+      required: true
+  - type: input
+    id: ubicacion
+    attributes:
+      label: Sección o enlace
+      description: "Título de la sección o enlace directo (ej. https://fgreyv.github.io/mas-carbono-menos-silicio/04-modelo-kolm3na/#fase-1-entendimiento-del-negocio)."
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de errata
+      options:
+        - Ortografía o tipeo
+        - Diferencia con el PDF original (conversión)
+        - Figura o tabla
+        - Nota al pie
+        - Referencia bibliográfica o enlace
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Texto actual
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Corrección propuesta
+      render: markdown
+    validations:
+      required: true
+  - type: input
+    id: formato
+    attributes:
+      label: Formato donde lo viste
+      placeholder: "Sitio web / PDF v1.0.0 / EPUB v1.0.0"

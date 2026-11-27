@@ -1,0 +1,28 @@
+name: "💡 Sugerencia"
+description: "Propón una mejora para el libro, el sitio o los formatos de descarga."
+title: "[Sugerencia] "
+labels: ["sugerencia"]
+body:
+  - type: dropdown
+    id: ambito
+    attributes:
+      label: Ámbito
+      options:
+        - Contenido / modelo Kolm3na
+        - Sitio web (navegación, diseño, accesibilidad)
+        - PDF o EPUB
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: sugerencia
+    attributes:
+      label: Sugerencia
+      description: "¿Qué propones y por qué?"
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional
+      description: "Referencias, capturas o ejemplos (opcional)."

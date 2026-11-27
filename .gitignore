@@ -1,0 +1,22 @@
+# Compilación
+site/
+dist/
+_book/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Manuscritos fuente (no se versionan)
+*.docx
+manuscrito/
