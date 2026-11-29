@@ -30,3 +30,7 @@ LA OBRA SE OTORGA BAJO ESTA LICENCIA PÚBLICA DE CREATIVE COMMONS. LA OBRA ESTÁ
 
 !!! note "Sobre esta edición digital"
     El texto de esta edición web fue convertido desde el manuscrito PDF original (403 páginas) sin modificar el contenido del autor: solo se corrigieron artefactos de conversión (encabezados y números de página, saltos de línea). Las figuras se reproducen desde el original. Si encuentras una diferencia con el libro impreso, por favor [reporta una errata](https://github.com/fgreyv/mas-carbono-menos-silicio/issues/new?template=errata.yml).
+
+    La edición impresa menciona *Licencia Creative Commons 3.0 Unported — Atribución – No Comercial – Compartir Igual* (CC BY-NC-SA 3.0). **Esta edición digital se publica bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).**
+
+[![Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional](assets/img/cc-by-nc-sa-4.0.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)

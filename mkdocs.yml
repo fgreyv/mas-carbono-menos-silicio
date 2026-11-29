@@ -9,6 +9,7 @@ repo_name: fgreyv/mas-carbono-menos-silicio
 edit_uri: edit/main/docs/
 copyright: >-
   Copyright &copy; 2025 Freddy V. Grey · ISBN 978-3-8852-0741-8 ·
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> ·
   <a href="https://fgreyv.github.io/mas-carbono-menos-silicio/creditos/">Créditos y licencia</a>
 
 theme:

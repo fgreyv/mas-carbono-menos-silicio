@@ -6,7 +6,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 
 ## [Sin publicar]
 
-## [1.0.0] - pendiente de fecha de publicación
+## [1.0.0] - 2026-11-27
 
 ### Añadido
 - Edición digital del *Cuaderno uno* convertida desde el PDF original (403 páginas, 22-08-2025): 12 capítulos/secciones en Markdown, 45 notas al pie, 11 tablas y 30 figuras.

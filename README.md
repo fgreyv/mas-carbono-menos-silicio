@@ -15,7 +15,7 @@
 [![Sitio](https://img.shields.io/github/actions/workflow/status/fgreyv/mas-carbono-menos-silicio/pages.yml?label=sitio&style=flat-square)](https://github.com/fgreyv/mas-carbono-menos-silicio/actions/workflows/pages.yml)
 [![ISBN](https://img.shields.io/badge/ISBN-978--3--8852--0741--8-informational?style=flat-square)](#datos-bibliográficos)
 [![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-blue?style=flat-square)](#)
-[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--ND%204.0-lightgrey?style=flat-square)](LICENSE)
+[![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](LICENSE)
 
 [**Leer en línea**](https://fgreyv.github.io/mas-carbono-menos-silicio/) · [**Descargar PDF / EPUB**](https://github.com/fgreyv/mas-carbono-menos-silicio/releases/latest) · [**Cómo citar**](#cómo-citar) · [**Reportar una errata**](https://github.com/fgreyv/mas-carbono-menos-silicio/issues/new?template=errata.yml)
 
@@ -135,7 +135,8 @@ Este repositorio publica una obra de autor: **no se aceptan cambios al contenido
 
 ## Licencia
 
-Copyright © 2025 Freddy V. Grey. Ver [LICENSE](LICENSE).
+Copyright © 2025 Freddy V. Grey.
 
-> [!IMPORTANT]
-> **Licencia pendiente de confirmación por el autor.** El archivo `LICENSE` contiene provisionalmente *Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0)*. La página de derechos del libro original indica *“Todos los derechos reservados”* y *“Licencia Creative Commons 3.0 Unported — Atribución – No Comercial – Compartir Igual”* (ver [Créditos y licencia](docs/creditos.md)); la licencia definitiva de este repositorio la decidirá el autor.
+Esta edición digital se publica bajo la licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). El [texto legal completo](LICENSE) está en este repositorio.
+
+La edición impresa menciona *«Licencia Creative Commons 3.0 Unported — Atribución – No Comercial – Compartir Igual»* (CC BY-NC-SA 3.0); esta edición digital se publica bajo **CC BY-NC-SA 4.0**.
