@@ -65,3 +65,26 @@ Use these renderings consistently in the remaining chapters unless a later conte
 - Preserve the author’s ISO numbering as written in each passage (e.g. ISO/IEC 27.001, ISO 22.301, ISO/IEC27001).
 - Correct only obvious typographical errors in well-known proper names (e.g. *Heinsenberg* → Heisenberg). Do not silently “fix” content.
 - If a later coined term is ambiguous, keep the Spanish in *italics* followed by the English in brackets on first use only.
+
+## Chapter 3 additions
+
+| Spanish | English | Notes |
+|---|---|---|
+| criticalidad / criticalidad autoorganizada | criticality / self-organized criticality | Kauffman / Bak; not “critique.” |
+| robustecimiento | robustening | Capacity name already used in chapters 1–3; the generic noun remains *robustness*. |
+| Ventorno / V<sub>entorno</sub> | V<sub>environment</sub> / Venvironment | Pair with V<sub>org</sub> / Vorg. |
+| adyacente posible | adjacent possible | Kauffman’s established English term. |
+| al borde del caos | at the edge of chaos | |
+| Gemelos Digitales | Digital Twins | |
+| Proyecto Cerebro Humano (HBP) | Human Brain Project (HBP) | |
+| conciencia situacional de seguridad de redes (NSSA) | Network Security Situational Awareness (NSSA) | |
+| simulación basada en multiagentes (MABS) | multi-agent-based simulation (MABS) | |
+| sistemas multiagentes (MAS) | multi-agent systems (MAS) | |
+| ciencias de redes (NS) | network sciences (NS) | |
+| awareness | awareness | Keep the English term as in the source; the author’s gloss is *expansion of awareness* (*ampliación de conciencia*) / *raising of awareness* (*toma de conciencia*). |
+| cuento del tío | *cuento del tío* | Keep the Spanish name of the scam; the source already explains it. |
+| Nueve reinas | *Nueve reinas* | Film title stays in Spanish. |
+| grupos operativos | operative groups | Pichón Rivière. |
+| Teoría U | Theory U | Movements: Co-initiating, Co-sensing, Presencing, Co-creating, Co-evolving. |
+| Cynefin (Simple, Complicado, Complejo, Caótico, Desordenado) | Cynefin (Simple, Complicated, Complex, Chaotic, Disordered) | Keep *Simple (Obvious)* where the source uses *Simple (Obvio)*. Approaches: Sense-Categorize-Respond, Sense-Analyze-Respond, Probe-Sense-Respond, Act-Sense-Respond. |
+| paisajes de fitness evolutivos | evolutionary fitness landscapes | |
