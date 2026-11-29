@@ -1,0 +1,36 @@
+/* Más Carbono, Menos Silicio — estilos del sitio */
+:root {
+  --mcms-amber: #ffc000;
+  --mcms-ink: #262626;
+}
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #f2b600;
+  --md-primary-fg-color--light: #ffd54f;
+  --md-primary-fg-color--dark: #c79100;
+  --md-primary-bg-color: #1f1f1f;
+  --md-primary-bg-color--light: #1f1f1fb3;
+}
+.md-typeset { font-size: .82rem; line-height: 1.7; }
+.md-typeset p { text-align: justify; hyphens: auto; }
+.md-typeset h1 { font-weight: 700; letter-spacing: -.01em; }
+.md-typeset img { border-radius: .2rem; display: block; margin: 1.2rem auto .4rem; max-width: 100%; }
+.md-typeset p.caption {
+  text-align: center; font-size: .72rem; font-style: italic;
+  color: var(--md-default-fg-color--light); margin-top: .2rem;
+}
+.md-typeset p.formula { text-align: center; font-size: .95rem; margin: 1.2rem 0; }
+.md-typeset table:not([class]) { font-size: .7rem; }
+.md-typeset table:not([class]) td { vertical-align: top; }
+
+/* Portada */
+.mcms-hero { display: grid; grid-template-columns: minmax(180px, 280px) 1fr; gap: 2rem; align-items: center; margin-bottom: 1.5rem; }
+.mcms-hero img { margin: 0; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.mcms-hero h1 { margin: 0 0 .4rem; font-size: 2.1rem; line-height: 1.1; }
+.mcms-hero .mcms-sub { font-size: .9rem; color: var(--md-default-fg-color--light); }
+@media screen and (max-width: 44.9375em) {
+  .mcms-hero { grid-template-columns: 1fr; }
+  .mcms-hero img { max-width: 220px; margin: 0 auto; }
+}
+.mcms-dedication { text-align: right; font-style: italic; }
+.md-typeset .grid.cards p, .md-typeset .mcms-hero p { text-align: left; }
+.md-typeset .mcms-hero h1, .md-typeset h1 { color: var(--md-default-fg-color); }

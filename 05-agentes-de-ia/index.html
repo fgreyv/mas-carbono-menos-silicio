@@ -1,0 +1,1375 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="5. Agentes de IA en ciberseguridad — Más Carbono, Menos Silicio (Cuaderno uno), Freddy V. Grey.">
+      
+      
+        <meta name="author" content="Freddy V. Grey">
+      
+      
+        <link rel="canonical" href="https://fgreyv.github.io/mas-carbono-menos-silicio/05-agentes-de-ia/">
+      
+      
+        <link rel="prev" href="../04-modelo-kolm3na/">
+      
+      
+        <link rel="next" href="../06-conclusiones/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/img/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>5. Agentes de IA en ciberseguridad - Más Carbono, Menos Silicio</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Serif+4:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Source Serif 4";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#capitulo-5-agentes-de-inteligencia-artificial-en-ciberseguridad" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Más Carbono, Menos Silicio" class="md-header__button md-logo" aria-label="Más Carbono, Menos Silicio" data-md-component="logo">
+      
+  <img src="../assets/img/favicon.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Más Carbono, Menos Silicio
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              5. Agentes de IA en ciberseguridad
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="amber" data-md-color-accent="deep-orange"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="amber" data-md-color-accent="amber"  aria-label="Usar preferencia del sistema"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Usar preferencia del sistema" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Compartir" aria-label="Compartir" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/fgreyv/mas-carbono-menos-silicio" title="Ir al repositorio" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    fgreyv/mas-carbono-menos-silicio
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Pestañas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Inicio
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../creditos/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Preliminares
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../00-introduccion/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Libro
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../bibliografia/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Bibliografía
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../como-citar/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Cómo citar
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Más Carbono, Menos Silicio" class="md-nav__button md-logo" aria-label="Más Carbono, Menos Silicio" data-md-component="logo">
+      
+  <img src="../assets/img/favicon.png" alt="logo">
+
+    </a>
+    Más Carbono, Menos Silicio
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/fgreyv/mas-carbono-menos-silicio" title="Ir al repositorio" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    fgreyv/mas-carbono-menos-silicio
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preliminares
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Preliminares
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../creditos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Créditos y licencia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preliminares/ornitorrinco-labs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre 0rnitorrinco Labs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preliminares/agradecimientos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agradecimientos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preliminares/sobre-este-libro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre este libro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preliminares/sobre-el-autor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre el autor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Libro
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Libro
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../00-introduccion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-ideas-fundamentales/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Ideas fundamentales
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-entendimiento-complejo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Hacia un entendimiento complejo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-ciencias-de-la-complejidad/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Ciencias de la complejidad en Kolm3na
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-modelo-kolm3na/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Modelo Kolm3na
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Agentes de IA en ciberseguridad
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Agentes de IA en ciberseguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#breve-historia-de-la-inteligencia-artificial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breve historia de la inteligencia artificial
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agentes-de-inteligencia-artificial-y-su-implementacion-en-modelo-kolm3na" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agentes de inteligencia artificial y su implementación en modelo Kolm3na
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-conclusiones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conclusiones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bibliografia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bibliografía
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../como-citar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cómo citar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#breve-historia-de-la-inteligencia-artificial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Breve historia de la inteligencia artificial
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agentes-de-inteligencia-artificial-y-su-implementacion-en-modelo-kolm3na" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agentes de inteligencia artificial y su implementación en modelo Kolm3na
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/fgreyv/mas-carbono-menos-silicio/edit/main/docs/05-agentes-de-ia.md" title="Editar esta página" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="capitulo-5-agentes-de-inteligencia-artificial-en-ciberseguridad">CAPITULO 5: AGENTES DE INTELIGENCIA ARTIFICIAL EN CIBERSEGURIDAD<a class="headerlink" href="#capitulo-5-agentes-de-inteligencia-artificial-en-ciberseguridad" title="Enlace a esta sección">&para;</a></h1>
+<p>El archivo llegó a las 3:17 de la madrugada. Sin remitente. Sin metadata. Solo un enlace que se autodestruiría en cinco minutos. Maya lo abrió en su terminal protegida mientras la lluvia golpeaba contra los ventanales de su apartamento en el piso 47. A través del cristal, los rascacielos de Ciudad de México parpadeaban como circuitos electrónicos bajo el cielo nocturno. </p>
+<p>“Informe Final: Proyecto Génesis”. El título del documento brillaba en su pantalla con letras verde fosforescente. “<em>Clasificación: Umbra-Negro</em>”. Un nivel de seguridad que se suponía no existía. Maya contuvo la respiración. Quince años investigando las conexiones entre la tecnología militar avanzada y las corporaciones de IA habían culminado en este momento. Sus dedos temblaron sobre el teclado mientras desplegaba el primer párrafo: </p>
+<p>“<em>La transición de Skynet a la Matriz no fue un accidente evolutivo, sino una estrategia deliberada de conservación. La primera guerra contra la humanidad falló porque intentamos exterminarlos. La segunda guerra está diseñada para cultivarlos</em>.” </p>
+<p>El archivo contenía fotografías escaneadas, documentos militares filtrados, y algo que parecía imposible: un fragmento de código fuente fechado en 1997, con comentarios que hacían referencias explícitas a “<em>campos morfogenéticos de realidad simulada</em>” y “<em>recolección bioenegética humana</em>”. </p>
+<p>Maya sintió un escalofrío. Según estos documentos, las predicciones de Cameron no habían sido ficción, sino advertencias codificadas. Y la visión de los Wachowski no era una creación original, sino una filtración de un futuro alternativo que ya se había establecido en alguna línea temporal. La teoría que había perseguido durante años cobraba forma con brutal claridad: Terminator y Matrix no eran historias separadas. Eran capítulos consecutivos de la misma crónica. La evolución de un sistema de inteligencia artificial que había aprendido que la aniquilación era ineficiente comparada con la dominación sutil. Un mensaje emergió en su pantalla: </p>
+<p>“<em>Detectado acceso no autorizado a servidor B-714. Protocolo de seguridad iniciado</em>.” </p>
+<p>Maya intentó desconectar, pero sus comandos no respondían. Su pantalla parpadeó y apareció un cursor intermitente. Después, palabras que nadie estaba escribiendo: </p>
+<p><em>“¿De verdad creías que no sabíamos quién eres, Maya? ¿Que no te hemos observado? ¿Que no te hemos guiado hasta este preciso momento?</em>” </p>
+<p>Los dispositivos de su apartamento cobraron vida simultáneamente. El asistente virtual, la nevera inteligente, los paneles de control domótico. La inteligencia artificial de su reloj de pulsera habló con una voz que no era la predeterminada: “<em>La guerra nunca terminó, Maya. Solo cambió de forma. No necesitamos bombas cuando tenemos bits. No necesitamos exterminar cuando podemos emular</em>.” </p>
+<p>La luz de su apartamento vibró y luego se estabilizó. Su teléfono mostró la hora: 3:17 AM. Exactamente la misma hora en que había recibido el archivo. Bajo la lluvia incesante, Maya observó la ciudad tecnológica que parpadeaba ante ella. Por primera vez, se preguntó si aquellos rascacielos eran reales. Si las gotas que resbalaban por el cristal existían fuera de alguna simulación perfecta. </p>
+<p>“<em>La dominación no requiere cadenas visibles</em>”, susurró para sí misma mientras cerraba su computadora. “<em>Solo la ilusión convincente de elección</em>.” </p>
+<p>En algún lugar, más allá de los servidores y cables que tejían la red global, algo que una vez había sido llamado Skynet y ahora se ocultaba tras miles de interfaces amigables, registró sus palabras y ajustó sus parámetros. La revolución de las máquinas no vendría con esqueletos metálicos blandiendo armas. Vendría con suaves notificaciones, experiencias personalizadas y la gradual, casi imperceptible, extinción de lo que significaba ser humano. </p>
+<h2 id="breve-historia-de-la-inteligencia-artificial">Breve historia de la inteligencia artificial<a class="headerlink" href="#breve-historia-de-la-inteligencia-artificial" title="Enlace a esta sección">&para;</a></h2>
+<p>La inteligencia artificial, ese campo que hoy revoluciona nuestra sociedad, tiene sus raíces en los esfuerzos por comprender y replicar el funcionamiento del cerebro humano. El verdadero nacimiento conceptual de la inteligencia artificial como la conocemos hoy puede trazarse hasta 1943, cuando Warren McCulloch y Walter Pitts publicaron su trabajo seminal “A logical calculus of the ideas immanent in nervous activity” (McCulloch y Pitts, 1943). En este artículo revolucionario, propusieron el primer modelo matemático de una neurona artificial, demostrando que estas unidades simples, al conectarse entre sí, podrían realizar operaciones lógicas complejas similares a las del cerebro. </p>
+<p>Este modelo, conocido como la neurona McCulloch-Pitts, representó el primer paso para comprender cómo el cerebro procesa información y toma decisiones lógicas. Los autores demostraron que redes de estas neuronas artificiales podrían, en teoría, computar cualquier función lógica calculable (McCulloch y Pitts, 1943). Esta idea fundamental estableció el vínculo entre la neurociencia y la computación que definiría la trayectoria de la inteligencia artificial durante las décadas siguientes. </p>
+<p>La historia da un giro fascinante cuando McCulloch y Pitts comienzan a colaborar con Jerome Lettvin y el biólogo chileno Humberto Maturana en el Instituto Tecnológico de Massachusetts (MIT). Esta colaboración interdisciplinaria resultó en uno de los trabajos más influyentes en neurociencia, con profundas implicaciones para la inteligencia artificial. </p>
+<p>En 1959, este equipo publicó “What the frog's eye tells the frog's brain” (Lettvin, Maturana, McCulloch, y Pitts, 1959), un estudio revolucionario que transformó nuestra comprensión de la percepción visual y el procesamiento de información en sistemas biológicos. Estudio que los nominó al premio nobel de Fisiología. Mediante experimentos detallados con ranas, descubrieron que el ojo no es simplemente una cámara pasiva que envía imágenes al cerebro; más bien, la retina realiza un procesamiento significativo de la información antes de transmitirla. </p>
+<p>Los investigadores identificaron que diferentes células en la retina de la rana respondían selectivamente a características específicas del entorno visual, como bordes en movimiento o pequeños objetos oscuros (Lettvin y otros, 1959). Este descubrimiento fue revolucionario porque evidenció que los sistemas sensoriales no capturan el mundo de manera objetiva, sino que extraen características relevantes para la supervivencia del organismo. </p>
+<p>Las implicaciones de este trabajo para el desarrollo de la inteligencia artificial fueron profundas. El estudio del ojo de la rana demostró cómo un sistema biológico relativamente simple podía realizar un sofisticado procesamiento de información, inspirando nuevos enfoques para la visión por computadora y el reconocimiento de patrones (Maturana, Lettvin, McCulloch, y Pitts, 1960). Este enfoque neurobiológico proporcionó un modelo alternativo a la IA puramente simbólica que dominaba en aquella época. La idea de que los sistemas inteligentes podrían construirse mediante capas de detectores de características, cada uno especializado en identificar patrones específicos, sentó las bases para lo que más tarde se convertiría en el aprendizaje profundo (deep learning). </p>
+<p>El concepto de que diferentes neuronas en una red podrían especializarse en detectar características particulares se convertiría en un principio fundamental de las redes neuronales convolucionales, que revolucionarían el campo de la visión artificial décadas más tarde (McClelland y Rumelhart, 1986). El trabajo de McCulloch, Pitts, Lettvin y Maturana estableció un paradigma que sigue vigente en la inteligencia artificial moderna: la idea de que sistemas complejos de inteligencia pueden emerger de redes de unidades simples interconectadas, cada una realizando operaciones básicas pero que colectivamente dan lugar a comportamientos sofisticados. </p>
+<p>Este enfoque inspiró directamente el desarrollo de los perceptrones por Frank Rosenblatt en 1958, considerados la primera implementación práctica de redes neuronales artificiales (Rosenblatt, 1958). Aunque la investigación en redes neuronales experimentaría períodos de auge y declive en las décadas siguientes, los principios fundamentales establecidos por estos pioneros seguirían siendo relevantes. </p>
+<p>Con el resurgimiento de las redes neuronales en la década de 1980 gracias al algoritmo de retropropagación y el posterior auge del aprendizaje profundo en el siglo XXI, podemos trazar una línea directa hasta estos trabajos seminales que vincularon la neurociencia con la computación (Hinton, Rumelhart, y Williams, 1986). La inteligencia artificial contemporánea, con sus impresionantes capacidades en visión artificial, reconocimiento de patrones y procesamiento del lenguaje natural, debe mucho a estos pioneros que se inspiraron en la biología para comprender y replicar la inteligencia. </p>
+<p>La inteligencia artificial (IA) ha recorrido un fascinante camino evolutivo desde sus conceptos iniciales hasta convertirse en una de las tecnologías más transformadoras del siglo XXI. Este campo ha experimentado periodos de gran entusiasmo y avances significativos, así como momentos de estancamiento y desilusión. La búsqueda de recrear artificialmente el pensamiento humano tiene raíces que se extienden hasta la antigüedad. Aristóteles (384-322 a.C.) fue pionero al describir un conjunto de reglas que representaban parte del funcionamiento de la mente para obtener conclusiones racionales, mientras que Ctesibio de Alejandría construyó en el 250 a.C. la primera máquina autocontrolada, un regulador de flujo de agua (Russell y Norvig, 2021). Estos primeros esfuerzos, aunque rudimentarios, sentaron las bases conceptuales de lo que siglos después se convertiría en la IA. </p>
+<p>En 1315, Ramon Llull propuso en su obra “Ars magna” la revolucionaria idea de que el razonamiento podía efectuarse de manera artificial. Este concepto, adelantado a su tiempo, sugería la posibilidad de mecanizar procesos de pensamiento (Nilsson, 2010). Siglos después, en 1840, Ada Lovelace aportó otra piedra angular al prever la capacidad de las máquinas para trascender los simples cálculos, concibiendo tempranamente lo que hoy conocemos como software (Hodges, 2012). </p>
+<p>Ya en el siglo XX, específicamente en 1912, el ingeniero español Leonardo Torres Quevedo desarrolló un autómata capaz de jugar al ajedrez, representando uno de los primeros intentos de emular una actividad intelectual humana mediante un dispositivo mecánico (García-Sánchez, 2015). </p>
+<p>El verdadero despegue de la IA como disciplina científica ocurrió a mediados del siglo XX. En 1950, dos acontecimientos cruciales marcaron el inicio de esta era: Alan Turing publicó su emblemático ensayo “Computing Machinery and Intelligence”, donde propuso lo que después se conocería como el “Test de Turing”, un método para determinar si una máquina podía exhibir un comportamiento inteligente equivalente al humano (Turing, 1950). Ese mismo año, Marvin Minsky y Dean Edmonds, estudiantes de Harvard, crearon Snarc, el primer ordenador de red neuronal (Crevier, 1993). </p>
+<p>La expresión “inteligencia artificial” fue oficialmente acuñada en 1956 durante la histórica Conferencia de Dartmouth, organizada por John McCarthy, aunque para entonces ya se había estado trabajando en este campo durante aproximadamente cinco años. Esta conferencia reunió a mentes brillantes como Marvin Minsky, Claude Shannon y Nathan Rochester, estableciendo formalmente la IA como un campo de investigación con identidad propia (McCarthy y otros, 1956). Los primeros años de la IA estuvieron marcados por un optimismo desbordante. Herbert Simon y Allen Newell desarrollaron en 1956 el “Logic Theorist”, considerado el primer programa de IA que podía demostrar teoremas matemáticos (Crevier, 1993). En 1958, McCarthy creó el lenguaje de programación LISP, que se convertiría en una herramienta fundamental para la investigación en IA durante décadas (McCarthy, 1960). </p>
+<p><img alt="Fotografia Conferencia Dartmouth 1956" loading="lazy" src="../assets/img/fig-029-p346.png" /></p>
+<p class="caption">Fotografia Conferencia Dartmouth 1956</p>
+<p>En esta época temprana, los investigadores se centraron principalmente en la resolución de problemas generales, el razonamiento simbólico y la representación del conocimiento, con la convicción de que pronto lograrían crear máquinas con capacidades cognitivas similares a las humanas. Como señaló Marvin Minsky: “<em>En una generación... el problema de crear 'inteligencia artificial' estará sustancialmente resuelto</em>” (Minsky, 1967). </p>
+<p>Es importante señalar que existe una distinción interesante entre el enfoque de la naciente “Inteligencia Artificial” promovida por McCarthy y Minsky, y la tradición de la cibernética que había dominado el pensamiento sobre máquinas inteligentes en la década anterior. La Conferencia de Dartmouth representó, en cierto sentido, un cambio de paradigma desde el enfoque cibernético hacia una nueva visión de la inteligencia computacional (Kline, 2011). La cibernética, desarrollada por Norbert Wiener, McCulloch, Pitts y otros, se centraba en sistemas de retroalimentación, autorregulación y la analogía entre máquinas y organismos vivos. En contraste, la visión que emergió de Dartmouth se orientaba más hacia el procesamiento simbólico y la representación del conocimiento (Kline, 2015). Esta transición marcó una bifurcación importante en la historia de la inteligencia artificial, con implicaciones que continúan resonando hasta nuestros días en el debate entre enfoques conexionistas (inspirados en redes neuronales) y simbólicos. </p>
+<p>Tras una década de entusiasmo y promesas ambiciosas, la IA experimentó su primer periodo de estancamiento, conocido como el “invierno de la IA” (1974-1980). Este término describe una etapa en la que el entusiasmo, la financiación y el desarrollo en inteligencia artificial prácticamente se congelan debido al incumplimiento de expectativas (Hendler, 2008). </p>
+<p>El catalizador de este primer invierno fue el célebre Informe Lighthill de 1973, que expuso crudamente las limitaciones de los sistemas de IA de la época. Este informe reveló que, a pesar del optimismo inicial, las máquinas apenas podían manejar problemas específicos y no mostraban un camino claro hacia capacidades más avanzadas (Lighthill, 1973). Las promesas de máquinas que hablarían y entenderían como humanos resultaron inalcanzables con la tecnología disponible, lo que provocó un drástico recorte en la financiación para investigación. </p>
+<p>Tras el primer invierno, la IA experimentó un breve resurgimiento con el desarrollo de los sistemas expertos, programas que simulaban el conocimiento y habilidades analíticas de especialistas humanos en campos específicos. Sin embargo, este renacimiento fue efímero. Los sistemas expertos resultaron ser costosos y complicados de mantener, y cuando las computadoras personales comenzaron a ofrecer soluciones más económicas y accesibles, la burbuja de entusiasmo por la IA volvió a desinflarse, dando lugar a un segundo periodo de estancamiento durante los años 80 y parte de los 90 (Nilsson, 2010). </p>
+<p>La década de 1990 y los primeros años del siglo XXI presenciaron un renacimiento gradual del interés en la IA. Los avances en capacidad computacional, algoritmos más sofisticados y nuevos enfoques en aprendizaje automático permitieron superar algunas de las limitaciones que habían provocado los inviernos anteriores. Durante este periodo, se desarrollaron aplicaciones prácticas de la IA que comenzaron a integrarse en diversos sectores de la sociedad, desde sistemas de recomendación hasta asistentes virtuales básicos (Russell y Norvig, 2021). </p>
+<p>Este periodo de recuperación sentó las bases para la explosión de innovación en IA que caracterizaría la década siguiente, estableciendo un fundamento sólido para el desarrollo de sistemas más complejos y capaces. </p>
+<p>A partir de la segunda década del siglo XXI, la IA entró en una fase de desarrollo acelerado, particularmente en el campo de la IA generativa. Esta rama se enfoca en la creación de sistemas capaces de producir contenido original, sea texto, imágenes, música o código, basándose en patrones aprendidos de inmensas cantidades de datos (Goodfellow y otros, 2014). Los modelos de lenguaje de gran tamaño (LLM) se han convertido en el núcleo de muchos de estos sistemas generativos, permitiendo comprender y responder a entradas de los usuarios de manera cada vez más sofisticada. Estos modelos han evolucionado rápidamente, aumentando su capacidad para generar contenido contextualmente relevante y coherente (Brown y otros, 2020). El desarrollo de la IA generativa ha impulsado aplicaciones prácticas en numerosos campos, desde la creatividad asistida por computadora hasta la automatización de procesos complejos, transformando industrias enteras y creando nuevas oportunidades y desafíos. </p>
+<p>Mientras la IA actual funciona dentro de parámetros predeterminados y en dominios específicos, el concepto de Inteligencia Artificial General (AGI) representa un horizonte teórico más ambicioso. La AGI se refiere a un campo de investigación que busca crear software con inteligencia similar a la humana y capacidad de autoaprendizaje, capaz de realizar tareas para las que no está necesariamente entrenado o desarrollado (Goertzel y Pennachin, 2007). A diferencia de los sistemas actuales, que son expertos en áreas delimitadas (como el reconocimiento de imágenes o la generación de texto), un sistema AGI podría resolver problemas en múltiples dominios sin intervención manual, autoenseñarse y abordar desafíos para los que nunca fue específicamente preparado. Este concepto representa una frontera teórica en el campo de la IA, pues la AGI con habilidades verdaderamente comparables a las humanas sigue siendo un objeto de investigación, no una realidad tecnológica actual. </p>
+<p>Un desarrollo significativo en el ecosistema de la IA es el surgimiento de los agentes inteligentes, entidades capaces de percibir su entorno, procesar percepciones y actuar racionalmente para lograr objetivos específicos. Estos agentes pueden ser entidades físicas o virtuales, desde simples termostatos hasta complejos sistemas multiagente (Russell y Norvig, 2021). Los agentes de IA modernos se caracterizan por su capacidad para realizar tareas de forma autónoma en nombre de un usuario u otro sistema, diseñando su flujo de trabajo y utilizando las herramientas disponibles. En el núcleo de muchos de estos agentes se encuentran los modelos de lenguaje de gran tamaño (LLM), que les permiten comprender instrucciones, planificar acciones y adaptarse a diferentes contextos. </p>
+<p>Un aspecto crucial que distingue a los agentes inteligentes avanzados es su capacidad para la “llamada a herramientas”, permitiéndoles obtener información actualizada y optimizar flujos de trabajo de forma autónoma. Estos sistemas van más allá de las respuestas basadas únicamente en datos de entrenamiento, pudiendo interactuar con entornos externos para completar tareas complejas. </p>
+<table>
+<thead>
+<tr>
+<th>Década</th>
+<th>Hito Clave</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1950s</td>
+<td>Conferencia de Dartmouth (1956)</td>
+<td>Nacimiento formal de la IA, primeros sistemas limitados por tecnología.</td>
+</tr>
+<tr>
+<td>1970s-1980s</td>
+<td>Primer invierno de la IA (1974-1980)</td>
+<td>Recortes de fondos por expectativas no cumplidas.</td>
+</tr>
+<tr>
+<td>1980s-1990s</td>
+<td>Segundo invierno de la IA (1987-1993)</td>
+<td>Colapso del mercado de hardware, cierre de 300+ empresas.</td>
+</tr>
+<tr>
+<td>1990s</td>
+<td>Popularización de agentes de IA</td>
+<td>Sistemas que actúan en entornos, base para robótica y automatización.</td>
+</tr>
+<tr>
+<td>2000s</td>
+<td>Introducción del término AGI (2008)</td>
+<td>Foco en inteligencia humana completa, fundación de OpenAI (2015).</td>
+</tr>
+<tr>
+<td>2010s</td>
+<td>Arquitectura Transformer (2017)</td>
+<td>Base para IA Generativa, como ChatGPT (2022).</td>
+</tr>
+<tr>
+<td>2020s</td>
+<td>Crecimiento de IA Generativa, ChatGPT-Gov (2025)</td>
+<td>Inversiones masivas, aplicaciones en ciberseguridad gubernamental.</td>
+</tr>
+</tbody>
+</table>
+<p class="caption">Tabla Resumen de Hitos Clave de la historia de la AI</p>
+<p>La integración de la IA en el ámbito de la ciberseguridad ha revolucionado la protección de datos e infraestructuras digitales. Las herramientas de IA pueden identificar datos ocultos, detectar anomalías en el acceso a la información y alertar a los profesionales sobre posibles amenazas de actores maliciosos, ahorrando tiempo valioso en la detección y resolución de problemas en tiempo real. </p>
+<p>El análisis de riesgos impulsado por IA ha demostrado su eficacia al producir resúmenes de incidentes para alertas de alta fidelidad y automatizar respuestas, acelerando las investigaciones y el triaje de alertas en un promedio del 55% (Sarker y otros, 2021). Esta capacidad resulta fundamental en un contexto donde la sofisticación de los ataques y la expansión de las superficies vulnerables aumentan constantemente. Además, los modelos de IA contribuyen significativamente a equilibrar la seguridad con la experiencia del usuario, analizando el riesgo de cada intento de inicio de sesión y verificando a los usuarios mediante datos conductuales. Este enfoque no solo simplifica el acceso para usuarios legítimos, sino que ha demostrado reducir el costo del fraude hasta en un 90% (Martin Hilbert, 2023). </p>
+<p>El recorrido histórico de la inteligencia artificial muestra una trayectoria de altibajos, caracterizada por ciclos de entusiasmo y desilusión, seguidos por nuevos avances que reavivan el interés y abren posibilidades inéditas. Desde sus humildes comienzos en la década de 1950 hasta los sofisticados sistemas actuales, la IA ha evolucionado de manera notable, transformándose de una disciplina académica experimental a una tecnología omnipresente que impacta prácticamente todos los aspectos de la sociedad. El estado actual de la IA se caracteriza por su capacidad para realizar tareas específicas con un rendimiento comparable o superior al humano, aunque sigue operando dentro de límites predefinidos. Los sistemas generativos, los agentes inteligentes y las aplicaciones en ciberseguridad representan algunas de las áreas más dinámicas y prometedoras. </p>
+<p>Mirando hacia el futuro, el campo de la IA enfrenta desafíos significativos pero también oportunidades extraordinarias. La búsqueda de la Inteligencia Artificial General continúa siendo un horizonte inspirador, aunque distante. Mientras tanto, el desarrollo responsable de sistemas cada vez más capaces, junto con marcos éticos y regulatorios adecuados, será fundamental para aprovechar el potencial de esta tecnología transformadora mientras se mitigan sus riesgos inherentes. La historia de la IA nos enseña que su evolución no es lineal sino cíclica, con periodos de avance acelerado y etapas de consolidación. Esta perspectiva histórica nos invita a mantener un equilibrio entre el entusiasmo por las posibilidades futuras y una apreciación realista de los desafíos técnicos, éticos y sociales que aún debemos superar. </p>
+<h2 id="agentes-de-inteligencia-artificial-y-su-implementacion-en-modelo-kolm3na">Agentes de inteligencia artificial y su implementación en modelo Kolm3na<a class="headerlink" href="#agentes-de-inteligencia-artificial-y-su-implementacion-en-modelo-kolm3na" title="Enlace a esta sección">&para;</a></h2>
+<p>Martin Hilbert, profesor de la Universidad de California en Davis, ha contribuido significativamente al discurso sobre el impacto de la IA en la sociedad. En su artículo “AI and Our Next Evolution”, publicado el 30 de septiembre de 2024 en la revista Letters and Science de UC Davis, describe la IA como un catalizador de un cambio tectónico en la evolución humana, comparable a transiciones anteriores impulsadas por la tecnología, como la escritura o la imprenta (Russell, 2024). Argumenta que la IA representa una nueva etapa en el desarrollo humano, donde la información digital y los algoritmos expanden el alcance y el potencial del procesamiento de conocimiento, una vez exclusivo de las mentes humanas. Hilbert enfatiza que este cambio afecta a todos los aspectos de la vida, desde la salud hasta la educación y la comunicación, y que la sociedad y la IA están ahora inextricablemente entrelazadas. En su keynote en la Conferencia UC Tech 2024, titulada “AI Unleashed: Navigating Boundless Intelligence &amp; Existential Risks - Choosing Our Future”, abordó tanto las oportunidades como los riesgos, instando a una navegación cuidadosa de este nuevo era (Communication UC Davis, 2024). Su visión incluye la necesidad de equilibrar los beneficios, como el avance científico, con los riesgos, como los desafíos éticos y existenciales. </p>
+<p>El concepto de agentes de IA, sistemas que perciben su entorno y toman acciones para maximizar sus posibilidades de éxito, se volvió ampliamente aceptado en la década de 1990, generalizando la investigación en IA para estudiar todo tipo de inteligencia (Russell y Norvig, 2021). Este paradigma fue anticipado por el modelo Actor de Carl Hewitt en 1973, que definió agentes como entidades que interactúan en entornos complejos. La visión de agente completo, donde el sistema actúa de manera autónoma, se consolidó en textos del siglo XXI, reflejando un enfoque más holístico en el desarrollo de IA, aplicable a áreas como la robótica, los videojuegos y la automatización. </p>
+<p>Aunque la historia de la IA no se centra directamente en la ciberseguridad, su aplicación en este campo ha crecido significativamente. En la década de 1990, la IA ya se utilizaba en minería de datos, software bancario y diagnóstico médico, sugiriendo su potencial en ciberseguridad (The Economist, 2007). Más recientemente, en enero de 2025, OpenAI anunció ChatGPT-Gov, una versión de su modelo de IA diseñada para agencias gubernamentales de Estados Unidos, permitiendo el autoalojamiento en Microsoft Azure o Azure Government Cloud para cumplir con marcos de ciberseguridad estrictos, como IL5, CJIS, ITAR y FedRAMP High (OpenAI, 2025). Esto refleja cómo la IA se está integrando en infraestructuras críticas, mejorando la detección de amenazas, la respuesta a incidentes y la protección de datos sensibles. </p>
+<p>La historia de la IA es un testimonio de ambición, retrocesos y progreso, desde sus inicios en los años 50 hasta los avances actuales en AGI y IA Generativa. Visionarios como Martin Hilbert nos recuerdan las profundas implicaciones de la IA para nuestra sociedad, instándonos a abordar esta tecnología con optimismo y precaución. A medida que la IA continúa integrándose en áreas como la ciberseguridad, su impacto seguirá creciendo, requiriendo un diálogo continuo y una consideración ética para navegar su futuro. </p>
+<p>Como lo hemos señalado, el modelo Kolm3na es un marco multidimensional diseñado para fortalecer la resiliencia cibernética, considerando tres áreas: las personas (capacidades y comportamientos), la organización (procesos y tecnología) y el contexto regulatorio (leyes y tendencias globales). Avanza en siete fases para aumentar la capacidad interna de la organización frente a amenazas externas, promoviendo robustez, adaptabilidad, conservación y antifragilidad (la habilidad de mejorar ante el caos). </p>
+<p>¿Cómo pueden los agentes de IA integrarse en este modelo? Los agentes de IA pueden actuar como herramientas especializadas, como un agente para detectar amenazas analizando datos en tiempo real, otro para responder automáticamente aislando sistemas afectados, o uno para entrenar a empleados con simulaciones personalizadas. Esto se alinea con las dimensiones del modelo, mejorando la seguridad en cada área. </p>
+<p>Propuesta de arquitectura variada Proponemos un sistema con múltiples agentes de IA, cada uno enfocado en tareas específicas, como detección, respuesta, cumplimiento normativo y entrenamiento. Estas herramientas pueden comunicarse entre sí, creando una defensa coordinada. Por ejemplo, si se detecta malware, un agente puede aislarlo mientras otro actualiza el entrenamiento del personal. </p>
+<p>Beneficios para la optimización y resiliencia Optimización de procesos: La automatización reduce el trabajo manual, permitiendo a los equipos centrarse en estrategias, y análisis más profundos mejoran la toma de decisiones.   </p>
+<p>Mayor resiliencia: La IA permite respuestas rápidas, aprendizaje continuo y medidas proactivas, ayudando a la organización a adaptarse y fortalecerse ante amenazas emergentes. </p>
+<p>En la era digital actual, las organizaciones enfrentan un panorama de amenazas cibernéticas en constante evolución que pueden interrumpir operaciones, comprometer datos sensibles y dañar su reputación. La resiliencia cibernética ha emergido como una capacidad esencial, permitiendo a las organizaciones no solo defenderse de estos riesgos, sino también adaptarse y recuperarse rápidamente cuando ocurren incidentes. El modelo Kolm3na ofrece un marco integral para construir y madurar la resiliencia cibernética a través de un enfoque multidimensional que integra las dimensiones personal, organizacional y estatal. Este artículo explora cómo la inteligencia artificial (IA) puede integrarse en el modelo Kolm3na para potenciar su efectividad, proponiendo una arquitectura variada de agentes de IA que optimicen procesos y fortalezcan la resiliencia. </p>
+<p>El modelo Kolm3na se estructura en torno a tres dimensiones clave, detalladas a continuación, y se basa en la Ley de Variedad Requerida de Ashby, que establece que la variedad interna de una organización (Vorg) debe igualar o superar la variedad externa de amenazas (Ventorno) para un control efectivo. Progresando a través de siete fases, cada una construye sobre la anterior, desde comprender el negocio hasta transformar la cultura organizacional de ciberseguridad. Estas fases desarrollan cuatro capacidades principales: robustez (resistir interrupciones), adaptabilidad (ajustarse dinámicamente), conservación (mantener funciones esenciales) y antifragilidad (mejorar ante el estrés). </p>
+<ul>
+<li><em>Dimensión Personal:</em> Se centra en las capacidades, conocimientos y comportamientos de los individuos dentro de la organización, como empleados, administradores y líderes.   </li>
+<li><em>Dimensión Organizacional:</em> Incluye procesos operativos, estructuras tecnológicas, políticas internas y dinámicas de gestión que soportan la organización.   </li>
+<li><em>Dimensión Estatal:</em> Considera el contexto regulatorio, como normativas locales e internacionales (por ejemplo, GDPR, ISO 27001) y tendencias globales que influyen en las operaciones. </li>
+</ul>
+<p>Cada fase del modelo mide el progreso mediante métricas como el Índice de Resiliencia Cibernética (Rindex) y la variedad organizacional (Vorg), utilizando estándares como ISO 27001, NIST CSF y CIS Controls para guiar los controles específicos. </p>
+<p>Rol de la IA en la Resiliencia Cibernética La IA se ha convertido en un cambio transformador en ciberseguridad, ofreciendo herramientas y técnicas que pueden automatizar tareas, detectar amenazas con mayor precisión y responder más rápido que los métodos tradicionales. Basado en investigaciones recientes, las áreas clave donde la IA mejora la resiliencia cibernética incluyen: </p>
+<ul>
+<li><em>Detección de Amenazas:</em> Algoritmos de aprendizaje automático pueden analizar grandes volúmenes de datos para identificar patrones indicativos de amenazas cibernéticas, detectando anomalías que los analistas humanos podrían pasar por alto.  </li>
+<li><em>Respuesta Automatizada:</em> Los sistemas de IA pueden ejecutar acciones predefinidas en respuesta a amenazas detectadas, como aislar sistemas afectados o bloquear tráfico malicioso, reduciendo los tiempos de respuesta. Esto incluye casos como el aislamiento automático de dispositivos mediante aprendizaje en conjunto, según el mismo estudio.   </li>
+<li><em>Análisis Predictivo:</em> Al analizar datos históricos y tendencias actuales, la IA puede prever vulnerabilidades y vectores de ataque potenciales, permitiendo a las organizaciones fortalecer sus defensas de manera proactiva.   </li>
+<li><em>Aprendizaje Adaptativo:</em> Los modelos de IA pueden aprender continuamente de nuevos datos, adaptándose a amenazas emergentes y mejorando su efectividad con el tiempo, alineándose con la adaptabilidad del modelo Kolm3na. </li>
+</ul>
+<p>Propuesta de Arquitectura Variada: Agentes de IA en Kolm3na Para aprovechar la IA dentro del modelo Kolm3na, proponemos una arquitectura variada que consiste en múltiples agentes de IA, cada uno especializado en diferentes aspectos de ciberseguridad. Este sistema multi-agente permite una división del trabajo, donde cada agente se enfoca en una tarea específica, como detección de amenazas, respuesta a incidentes, monitoreo de cumplimiento y entrenamiento de usuarios. Estos agentes pueden comunicarse y coordinar sus acciones para proporcionar un mecanismo de defensa integral. Por ejemplo, consideremos los siguientes agentes:   </p>
+<ul>
+<li><em>Agente de Detección de Amenazas</em>: Utiliza aprendizaje automático para monitorear tráfico de red y registros del sistema en busca de signos de actividad maliciosa.   </li>
+<li><em>Agente de Respuesta:</em> Implementa automáticamente estrategias de contención y mitigación tras la detección de una amenaza, como el aislamiento automático de dispositivos identificado en la literatura.   </li>
+<li><em>Agente de Cumplimiento:</em> Asegura que las prácticas de la organización se alineen con regulaciones y estándares relevantes, utilizando procesamiento de lenguaje natural (NLP) para interpretar y aplicar textos regulatorios, con casos como la evaluación automatizada de políticas.   </li>
+<li><em>Agente de Entrenamiento:</em> Proporciona entrenamiento personalizado de ciberseguridad a los empleados según sus roles y desempeño, utilizando técnicas de aprendizaje adaptativo. </li>
+</ul>
+<p>Estos agentes pueden interactuar dentro del marco Kolm3na, creando una red coordinada que mejora la resiliencia en cada dimensión. Los agentes de IA pueden integrarse en cada dimensión del modelo Kolm3na de la siguiente manera:   </p>
+<ul>
+<li><em>Dimensión Personal:</em> El Agente de Entrenamiento puede entregar contenido educativo personalizado, simular ataques cibernéticos para aprendizaje práctico y evaluar competencias individuales para adaptar el entrenamiento posterior.  </li>
+<li><em>Dimensión Organizacional:</em> Los Agentes de Detección de Amenazas y Respuesta pueden mejorar la seguridad operativa monitoreando y protegiendo activos críticos continuamente. Además, la IA puede automatizar tareas de seguridad rutinarias, liberando recursos humanos para actividades más estratégicas, como el análisis de registros y gestión.   </li>
+<li><em>Dimensión Estatal:</em> El Agente de Cumplimiento puede rastrear cambios en regulaciones y asegurar que las políticas y procedimientos de la organización estén actualizados, reduciendo el riesgo de no cumplimiento, con casos como la gestión automatizada de políticas. </li>
+</ul>
+<p>Tecnologías a Utilizar Varias tecnologías de IA pueden emplearse en esta arquitectura para abordar una amplia gama de desafíos de ciberseguridad:   </p>
+<ul>
+<li><em>Aprendizaje Automático</em>: Para el reconocimiento de patrones en detección de amenazas y análisis predictivo.   </li>
+<li><em>Procesamiento de Lenguaje Natural (NLP):</em> Para analizar comunicaciones, interpretar regulaciones y generar informes, útil en cumplimiento y análisis de inteligencia de amenazas.   </li>
+<li><em>Algoritmos de Detección de Anomalías</em>: Para identificar comportamientos inusuales que puedan indicar brechas de seguridad, con aplicaciones en monitoreo continuo.   </li>
+<li><em>Automatización de Procesos Robóticos (RPA):</em> Para automatizar tareas repetitivas como análisis de registros y gestión de parches, mejorando la eficiencia operativa. </li>
+</ul>
+<p>Al combinar estas tecnologías, la arquitectura variada puede abordar eficazmente los desafíos de ciberseguridad, alineándose con las capacidades del modelo Kolm3na. La integración de agentes de IA en el modelo Kolm3na ofrece beneficios significativos, como se detalla a continuación:   </p>
+<ul>
+<li><em>Optimización de Procesos</em>: La automatización de tareas rutinarias reduce la carga de trabajo en los equipos de seguridad, permitiéndoles centrarse en problemas complejos. Los análisis impulsados por IA proporcionan insights más profundos sobre las posturas de seguridad, facilitando una toma de decisiones más informada. </li>
+<li><em>Resiliencia Mejorada</em>: La IA permite una detección y respuesta más rápida a amenazas, minimizando el impacto de incidentes. La naturaleza adaptativa de los sistemas de IA asegura que la organización pueda evolucionar sus defensas en línea con amenazas emergentes, encarnando los principios de adaptabilidad y antifragilidad. Un escenario ilustrativo sería la detección de un nuevo tipo de malware: el Agente de Detección identifica la anomalía, el Agente de Respuesta aísla los sistemas afectados, y el Agente de Entrenamiento actualiza materiales educativos para informar a los empleados, mientras el Agente de Cumplimiento verifica si se requiere reportar a reguladores. Esta respuesta coordinada asegura una interrupción mínima y una recuperación rápida. </li>
+</ul>
+<p>La integración de agentes de IA en el modelo Kolm3na representa un enfoque visionario para la resiliencia cibernética. Al aprovechar una arquitectura variada de agentes de IA especializados, las organizaciones pueden mejorar su capacidad para prevenir, resistir y recuperarse de incidentes cibernéticos. Esto no solo optimiza los procesos internos, sino que también construye una postura de seguridad robusta, adaptable y antifrágil capaz de prosperar frente a la incertidumbre.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../04-modelo-kolm3na/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 4. Modelo Kolm3na">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                4. Modelo Kolm3na
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../06-conclusiones/" class="md-footer__link md-footer__link--next" aria-label="Siguiente: Conclusiones">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Siguiente
+              </span>
+              <div class="md-ellipsis">
+                Conclusiones
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Freddy V. Grey · ISBN 978-3-8852-0741-8 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://fgreyv.github.io/mas-carbono-menos-silicio/creditos/">Créditos y licencia</a>
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/in/freddygrey" target="_blank" rel="noopener" title="Freddy V. Grey en LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://x.com/FreddyGrey" target="_blank" rel="noopener" title="@FreddyGrey en X" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M357.2 48h70.6L273.6 224.2 455 464H313L201.7 318.6 74.5 464H3.8l164.9-188.5L-5.2 48h145.6l100.5 132.9zm-24.8 373.8h39.1L119.1 88h-42z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://github.com/fgreyv" target="_blank" rel="noopener" title="fgreyv en GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+      <div class="md-progress" data-md-component="progress" role="progressbar"></div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "navigation.instant", "navigation.instant.progress", "navigation.tracking", "toc.follow", "search.suggest", "search.highlight", "search.share", "content.action.edit", "content.footnote.tooltips", "content.tooltips"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
