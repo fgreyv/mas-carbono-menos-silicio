@@ -1,63 +1,187 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/00-introduccion/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/00-introduccion/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/00-introduccion/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/01-ideas-fundamentales/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/01-ideas-fundamentales/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/01-ideas-fundamentales/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/02-entendimiento-complejo/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/02-entendimiento-complejo/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/02-entendimiento-complejo/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/03-ciencias-de-la-complejidad/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/03-ciencias-de-la-complejidad/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/03-ciencias-de-la-complejidad/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/04-modelo-kolm3na/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/04-modelo-kolm3na/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/04-modelo-kolm3na/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/05-agentes-de-ia/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/05-agentes-de-ia/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/05-agentes-de-ia/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/06-conclusiones/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/06-conclusiones/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/06-conclusiones/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/bibliografia/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/bibliografia/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/bibliografia/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/como-citar/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/como-citar/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/como-citar/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/creditos/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/creditos/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/creditos/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/agradecimientos/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/agradecimientos/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/agradecimientos/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/ornitorrinco-labs/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/ornitorrinco-labs/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/ornitorrinco-labs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/ornitorrinco-labs/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/sobre-el-autor/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/sobre-el-autor/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/sobre-el-autor/"/>
     </url>
     <url>
-         <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/sobre-este-libro/</loc>
-         <lastmod>2026-11-29</lastmod>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/sobre-este-libro/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/sobre-este-libro/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/00-introduction/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/00-introduction/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/01-fundamental-ideas/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/01-fundamental-ideas/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/02-complex-understanding/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/02-complex-understanding/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/03-complexity-sciences/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/03-complexity-sciences/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/04-kolm3na-model/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/04-kolm3na-model/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/05-ai-agents/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/05-ai-agents/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/06-conclusions/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/06-conclusions/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/bibliography/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/bibliography/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/credits/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/credits/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/how-to-cite/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/how-to-cite/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/about-the-author/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/about-the-author/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/about-this-book/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/about-this-book/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/acknowledgements/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/acknowledgements/"/>
+    </url>
+    <url>
+        <loc>https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/ornitorrinco-labs/</loc>
+        <lastmod>2026-11-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/preliminares/ornitorrinco-labs/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fgreyv.github.io/mas-carbono-menos-silicio/preliminares/ornitorrinco-labs/"/>
     </url>
 </urlset>
