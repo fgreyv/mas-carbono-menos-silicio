@@ -47,8 +47,6 @@ theme:
     - navigation.indexes
     - navigation.top
     - navigation.footer
-    - navigation.instant
-    - navigation.instant.progress
     - navigation.tracking
     - toc.follow
     - search.suggest
@@ -60,7 +58,68 @@ theme:
 
 plugins:
   - search:
-      lang: es
+      lang:
+        - es
+        - en
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: false
+      reconfigure_material: true
+      languages:
+        - locale: es
+          default: true
+          name: Español
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Más Carbono, Menos Silicio
+          site_description: >-
+            Notebook One · Kolm3na Model: integral cultural model (tactical/strategic) for the
+            building and maturation of cybersecurity and complex organizational cyber resilience.
+          copyright: >-
+            Copyright &copy; 2025 Freddy V. Grey · ISBN 978-3-8852-0741-8 ·
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> ·
+            <a href="https://fgreyv.github.io/mas-carbono-menos-silicio/en/credits/">Credits and license</a>
+          theme:
+            language: en
+            palette:
+              - media: "(prefers-color-scheme)"
+                toggle:
+                  icon: material/brightness-auto
+                  name: Switch to light mode
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: amber
+                accent: deep orange
+                toggle:
+                  icon: material/weather-sunny
+                  name: Switch to dark mode
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: amber
+                accent: amber
+                toggle:
+                  icon: material/weather-night
+                  name: Use system preference
+          nav:
+            - Home: index.md
+            - Preliminaries:
+                - Credits and license: credits.md
+                - About 0rnitorrinco Labs: preliminares/ornitorrinco-labs.md
+                - Acknowledgements: preliminares/acknowledgements.md
+                - About this book: preliminares/about-this-book.md
+                - About the author: preliminares/about-the-author.md
+            - Book:
+                - Introduction: 00-introduction.md
+                - 1. Fundamental ideas: 01-fundamental-ideas.md
+                - 2. Toward a complex understanding: 02-complex-understanding.md
+                - 3. Complexity sciences in Kolm3na: 03-complexity-sciences.md
+                - 4. The Kolm3na model: 04-kolm3na-model.md
+                - 5. AI agents in cybersecurity: 05-ai-agents.md
+                - Conclusions: 06-conclusions.md
+            - Bibliography: bibliography.md
+            - How to cite: how-to-cite.md
   - privacy:
       enabled: !ENV [CI, false]
 
@@ -86,6 +145,9 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+
+hooks:
+  - hooks/i18n_pairs.py
 
 extra:
   generator: false

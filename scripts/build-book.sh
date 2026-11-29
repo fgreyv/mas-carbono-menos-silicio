@@ -1,19 +1,38 @@
 #!/usr/bin/env bash
 # Genera el libro en EPUB y PDF a partir de docs/ con Pandoc.
-# Uso: scripts/build-book.sh [epub|pdf|all]   (por defecto: all)
+# Uso: scripts/build-book.sh [epub|pdf|all] [es|en] [outdir]
 # Requisitos: pandoc >= 3, python3 con PyYAML; para PDF, WeasyPrint.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-TARGET="${1:-all}"
-OUT_DIR="dist"
+TARGET="all"
+LANG_CODE="es"
+OUT_DIR=""
+for arg in "$@"; do
+  case "$arg" in
+    epub|pdf|all) TARGET="$arg" ;;
+    es|en) LANG_CODE="$arg" ;;
+    *) OUT_DIR="$arg" ;;
+  esac
+done
+if [[ -z "$OUT_DIR" ]]; then
+  OUT_DIR="dist"
+fi
 WORK="_book"
 NAME="mas-carbono-menos-silicio"
+META="book/metadata.yaml"
+PREPARE=(python3 scripts/prepare_book.py)
+if [[ "$LANG_CODE" == "en" ]]; then
+  WORK="_book-en"
+  NAME="more-carbon-less-silicon"
+  META="book/metadata-en.yaml"
+  PREPARE=(python3 scripts/prepare_book.py --lang en)
+fi
 VERSION="${VERSION:-$(git describe --tags --always 2>/dev/null || echo dev)}"
 rm -rf "$WORK" && mkdir -p "$OUT_DIR"
-mapfile -t CHAPTERS < <(python3 scripts/prepare_book.py "$WORK")
+mapfile -t CHAPTERS < <("${PREPARE[@]}" "$WORK")
 
 COMMON=(--from=markdown+autolink_bare_uris+raw_html-implicit_header_references
-        --metadata-file=book/metadata.yaml --resource-path=.:docs
+        --metadata-file="$META" --resource-path=.:docs
         --toc --toc-depth=2 --metadata=version:"$VERSION")
 
 if [[ "$TARGET" == "epub" || "$TARGET" == "all" ]]; then

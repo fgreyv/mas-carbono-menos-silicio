@@ -14,10 +14,12 @@
 [![Descargar](https://img.shields.io/github/v/release/fgreyv/mas-carbono-menos-silicio?label=PDF%20%7C%20EPUB&style=flat-square)](https://github.com/fgreyv/mas-carbono-menos-silicio/releases/latest)
 [![Sitio](https://img.shields.io/github/actions/workflow/status/fgreyv/mas-carbono-menos-silicio/pages.yml?label=sitio&style=flat-square)](https://github.com/fgreyv/mas-carbono-menos-silicio/actions/workflows/pages.yml)
 [![ISBN](https://img.shields.io/badge/ISBN-978--3--8852--0741--8-informational?style=flat-square)](#datos-bibliográficos)
-[![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-blue?style=flat-square)](#)
+[![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol%20%2B%20ingl%C3%A9s-blue?style=flat-square)](README.en.md)
 [![Licencia](https://img.shields.io/badge/licencia-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square)](LICENSE)
 
-[**Leer en línea**](https://fgreyv.github.io/mas-carbono-menos-silicio/) · [**Descargar PDF / EPUB**](https://github.com/fgreyv/mas-carbono-menos-silicio/releases/latest) · [**Cómo citar**](#cómo-citar) · [**Reportar una errata**](https://github.com/fgreyv/mas-carbono-menos-silicio/issues/new?template=errata.yml)
+[**Leer en línea (español)**](https://fgreyv.github.io/mas-carbono-menos-silicio/) · [**Read online (English)**](https://fgreyv.github.io/mas-carbono-menos-silicio/en/) · [**Descargar PDF / EPUB**](https://github.com/fgreyv/mas-carbono-menos-silicio/releases/latest) · [**Cómo citar**](#cómo-citar) · [**Reportar una errata**](https://github.com/fgreyv/mas-carbono-menos-silicio/issues/new?template=errata.yml)
+
+[English README](README.en.md)
 
 </div>
 
@@ -73,9 +75,10 @@ Según el propio libro, Kolm3na:
 
 ## Cómo leer
 
-- **En línea:** <https://fgreyv.github.io/mas-carbono-menos-silicio/> — búsqueda de texto completo, modo claro/oscuro y navegación por capítulo.
-- **PDF y EPUB:** cada versión publicada (`v*`) adjunta el libro en ambos formatos en [Releases](https://github.com/fgreyv/mas-carbono-menos-silicio/releases).
-- **En GitHub:** los capítulos son archivos Markdown en [`docs/`](docs/).
+- **En línea (español):** <https://fgreyv.github.io/mas-carbono-menos-silicio/> — búsqueda de texto completo, modo claro/oscuro, navegación por capítulo y selector de idioma.
+- **Online (English):** <https://fgreyv.github.io/mas-carbono-menos-silicio/en/> — English edition of Notebook One.
+- **PDF y EPUB:** cada versión publicada (`v*`) adjunta el libro en español e inglés, en ambos formatos, en [Releases](https://github.com/fgreyv/mas-carbono-menos-silicio/releases).
+- **En GitHub:** los capítulos en español están en [`docs/`](docs/); la traducción al inglés, en [`docs/en/`](docs/en/).
 
 ## Cómo citar
 
@@ -99,13 +102,14 @@ El archivo [`CITATION.cff`](CITATION.cff) habilita el botón **“Cite this repo
 | ISBN | 978-3-8852-0741-8 |
 | Sello | Publicado de forma independiente |
 | Extensión del original | 403 páginas (PDF) |
-| Idioma | Español |
+| Idioma | Español; edición en inglés |
 
 ## Estructura del repositorio
 
 ```text
 .
-├── docs/                    # Libro en Markdown (un archivo por capítulo) + figuras
+├── docs/                    # Libro en Markdown (español en la raíz; inglés en docs/en/)
+│   ├── en/                  # Edición en inglés (slugs en inglés)
 │   ├── assets/img/          # Portada y figuras extraídas del original
 │   └── stylesheets/         # Estilos del sitio
 ├── book/                    # Metadatos y estilos para PDF/EPUB (Pandoc)
@@ -122,12 +126,13 @@ El archivo [`CITATION.cff`](CITATION.cff) habilita el botón **“Cite this repo
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt -r requirements-book.txt
-mkdocs serve                      # sitio en http://127.0.0.1:8000
+mkdocs serve                      # sitio bilingüe en http://127.0.0.1:8000 (inglés en /en/)
 mkdocs build --strict             # verificación del sitio
 scripts/build-book.sh             # dist/mas-carbono-menos-silicio.{epub,pdf} (requiere Pandoc ≥ 3)
+scripts/build-book.sh all en      # dist/more-carbon-less-silicon.{epub,pdf}
 ```
 
-Para publicar una nueva versión: actualiza `CHANGELOG.md`, crea una etiqueta (`git tag v1.0.1 && git push --tags`) y el flujo de trabajo adjuntará PDF y EPUB a la Release.
+Para publicar una nueva versión: actualiza `CHANGELOG.md`, crea una etiqueta (`git tag v1.1.0 && git push --tags`) y adjunta los PDF y EPUB (español e inglés) a la Release.
 
 ## Contribuir
 

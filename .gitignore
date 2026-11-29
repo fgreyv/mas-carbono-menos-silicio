@@ -2,6 +2,7 @@
 site/
 dist/
 _book/
+_book-en/
 
 # Python
 .venv/

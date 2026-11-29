@@ -39,13 +39,40 @@ def nav_files(nav):
                     yield from nav_files(v)
 
 
+def lang_nav(cfg, lang):
+    if not lang:
+        return cfg["nav"]
+    for plugin in cfg.get("plugins") or []:
+        if not isinstance(plugin, dict) or "i18n" not in plugin:
+            continue
+        for item in plugin["i18n"].get("languages") or []:
+            if item.get("locale") == lang and item.get("nav"):
+                return item["nav"]
+    raise SystemExit(f"No nav found for language {lang}")
+
+
 def main():
+    global OUT
+    args = sys.argv[1:]
+    lang = None
+    if "--lang" in args:
+        i = args.index("--lang")
+        lang = args[i + 1]
+        del args[i:i + 2]
+    if args:
+        OUT = Path(args[0])
     cfg = yaml.load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"), Loader=_Loader)
     OUT.mkdir(parents=True, exist_ok=True)
-    files = [f for f in nav_files(cfg["nav"]) if f not in SKIP]
+    skip = set(SKIP)
+    if lang == "en":
+        skip = {"index.md", "how-to-cite.md"}
+    files = [f for f in nav_files(lang_nav(cfg, lang)) if f not in skip]
     outputs = []
+    docs_root = DOCS / lang if lang else DOCS
     for i, rel in enumerate(files):
-        src = DOCS / rel
+        src = docs_root / rel
+        if not src.exists():
+            src = DOCS / rel
         text = src.read_text(encoding="utf-8")
         text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
         text = re.sub(r"\[\^([\w-]+)\]", lambda m: f"[^c{i:02d}-{m.group(1)}]", text)

@@ -6,6 +6,14 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 
 ## [Sin publicar]
 
+## [1.1.0] - 2026-11-29
+
+### Añadido
+- Edición en inglés del *Cuaderno uno*: traducción completa de preliminares, introducción, capítulos 1–5, conclusiones, bibliografía, créditos y cómo citar.
+- Sitio bilingüe con MkDocs (español en la raíz, con las URL existentes sin cambios; inglés en `/en/`), selector de idioma y títulos de navegación en inglés.
+- `README.en.md` y enlace desde `README.md`.
+- PDF y EPUB de la edición en inglés (*More Carbon, Less Silicon – Notebook One*), con el título original en español como subtítulo.
+
 ## [1.0.0] - 2026-11-27
 
 ### Añadido
@@ -14,5 +22,6 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y l
 - Generación automática de PDF y EPUB con Pandoc al publicar una etiqueta `v*`.
 - `CITATION.cff`, guía de contribución, código de conducta y plantillas de *issues* (errata y sugerencia).
 
-[Sin publicar]: https://github.com/fgreyv/mas-carbono-menos-silicio/compare/v1.0.0...HEAD
+[Sin publicar]: https://github.com/fgreyv/mas-carbono-menos-silicio/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/fgreyv/mas-carbono-menos-silicio/releases/tag/v1.1.0
 [1.0.0]: https://github.com/fgreyv/mas-carbono-menos-silicio/releases/tag/v1.0.0
