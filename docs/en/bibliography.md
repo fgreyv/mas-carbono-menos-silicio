@@ -1,0 +1,590 @@
+---
+title: "Bibliography"
+description: "Bibliography — Más Carbono, Menos Silicio (Notebook One), Freddy V. Grey."
+---
+
+# BIBLIOGRAPHY
+
+The bibliographic entries below are reproduced as in the original Spanish edition.
+
+
+
+- Abraham, T. H. (2012). Warren McCulloch’s turn to cybernetics: What Walter Pitts contributed. Endeavour, 36(1), 32–39. https://doi.org/10.1016/j.endeavour.2011.10.002   
+- Acquisti A., Taylor C., Wagman L. (2016). The Economics of Privacy.
+- Adelaide Metro. (s.f.). Fare evaders are taking you for a ride. Obtenido de https://adelaidemetro.com.au/Announcements/News/Fare-evaders-are-taking-you-for-a-ride 
+- Agencia CTyS. (s.f.). Manuel Sadosky: La inteligencia más allá de la computación.https://www.ctys.com.ar/interdisciplinario/manuel-sadosky-la-inteligencia-mas-alla-de-la-computacion/ 
+- Agencia SINC. (2018). Reunión de la 'flota' de proyectos Flagship de la Comisión Europea. 
+- Ahmad, A., Maynard, S. B., & Shanks, G. (2020). A case analysis of information systems and security incident responses. International Journal of Information Management, 51, 102014. 
+- Alatorre, D., Gershenson, C., & Mateos, J. L. (2023). Stocks and cryptocurrencies: Antifragile or robust? A novel antifragility measure of the stock and cryptocurrency markets. PLOS ONE, 18(3), 1–21. doi:10.1371/journal.pone.0280487 IF 2023: 2.9 
+- Alatorre, D., Gershenson, C., & Mateos, J. L. (2023). Stocks and cryptocurrencies: Antifragile or robust? A novel antifragility measure of the stock and cryptocurrency markets. PLOS ONE, 18(3), 1–21. doi:10.1371/journal.pone.0280487 IF 2023: 2.9 
+- Alberts, C., & Dorofee, A. (2002). Operationally critical threat, asset, and vulnerability evaluation (OCTAVE) framework, version 1.0. Software Engineering Institute, Carnegie Mellon University. https://insights.sei.cmu.edu/library/operationally-critical-threat-asset-and-vulnerability-evaluation-octave-framework-version-10/ 
+- Allen, P. M. (2005). Understanding social and economic systems as evolutionary complex systems. En The Sage Handbook of Complexity and Management (pp. 123-145). Sage. 
+- Allen, P. M., & Holling, C. S. (2008). Discontinuities in Ecosystems and Other Complex Systems. Columbia University Press. 
+- Anderson, J., Wilson, M., & Chang, R. (2024). Quantitative cyber risk management: Measuring the effectiveness of FAIR methodology implementations. Journal of Cybersecurity Economics, 12(3), 78-92. 
+- Anderson, R. (2019). Security Engineering: A Guide to Building Dependable Distributed Systems. Wiley. 
+- Andress, J. (2021). The Basics of Information Security: Understanding the Fundamentals of InfoSec in Theory and Practice. Syngress. 
+- ANTEL. (2018). Historia de Internet en Uruguay. Administración Nacional de Telecomunicaciones. 
+- Apruzzese, G., Colajanni, M., Ferretti, L., Guido, A., & Marchetti, M. (2022). On the effectiveness of machine and deep learning for cyber security. In 2022 International Conference on Cyber Security and Protection of Digital Services (pp. 1-8). IEEE. 
+- Aravena, A. (2014). Centro de Innovación UC - Anacleto Angelini. ELEMENTAL. 
+- Arthur, W. B. (1994). Increasing Returns and Path Dependence in the Economy . University of Michigan Press. 
+- Arthur, W. B. (1994). Increasing Returns and Path Dependence in the Economy. University of Michigan Press. 
+- Ashby, W. R. (1956). An introduction to cybernetics. Chapman & Hall.
+- Ashenden, D., & Lawrence, D. (2022). Security dialogue: The key to building effective security cultures. Journal of Information Security Management, 15(2), 76-92. 
+- Asia-Pacific, U. (s.f.). Seoul Public Transport at a glance. Obtenido de http://www.asiapacific.uitp.org/sites/default/files/Seoul%20fact%20sheet%20June%202014.pdf 
+- Bada, M., & Nurse, J. R. C. (2019). Cyber security awareness campaigns: Why do they fail to change behaviour? arXiv. https://arxiv.org/abs/1901.02672 
+- Bak, P. (1996). How Nature Works: The Science of Self-Organized Criticality . Springer. 
+- Barabási, A.-L. (2002). Linked: The new science of networks. Perseus Publishing.   
+- Barabási, A.-L. (2016). Network science. Cambridge University Press.
+- Bar-Yam, Y. (1997). Dynamics of complex systems. Addison-Wesley.
+- Basiri, A., et al. (2016). Chaos Engineering. IEEE Software, 33(3), 35-41. https://doi.org/10.1109/MS.2016.60 
+- Bateson, G. (1972). Steps to an ecology of mind: Collected essays in anthropology, psychiatry, evolution, and epistemology. Ballantine Books.   
+- Battail, G. (2005). Uncertainty principle of genetic information in a living cell. Theoretical Biology and Medical Modelling, 2(40). https://doi.org/10.1186/1742-4682-2-40 
+- Bauman, Z. (2000). Mundo líquido: Modernidad y globalización . Fondo de Cultura Económica. 
+- Beer, S. (1966). Decision and control: The meaning of operational research and management cybernetics. Wiley.   
+- Beer, S. (1972). Brain of the Firm. Wiley.
+- Beer, S. (1979). The Heart of Enterprise. Wiley.
+- Bender, E. M., Gebru, T., McMillan-Major, A., & Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency (pp. 610-623). 
+- Berger, P. (2017). Punch Drunk: Lessons from Mike Tyson's Career. Harvard Business Review, 95(4), 112-118. 
+- Bernatchez, L., & Glemet, H. (2012). The biology of cultural conflict. Philosophical Transactions of the Royal Society B: Biological Sciences, 367(1589), 633-639. https://doi.org/10.1098/rstb.2011.0222 
+- Bertalanffy, L. (1968). General system theory: Foundations, development, applications. George Braziller. 
+- BirdNote. (2023). Migrations: Veeries predict hurricanes. https://www.birdnote.org/podcasts/birdnote-daily/migrations-veeries-predict-hurricanes   
+- Bishop M. (2017). Cybersecurity Curricular Guidelines.
+- Blackhat Speech. (s.f.). Security on Mifare Classic. Obtenido de https://www.blackhat.com/docs/sp-14/materials/arsenal/sp-14-Almeida-Hacking-MIFARE-Classic-Cards-Slides.pdf 
+- Blackwell, A., & Fernández, L. (2022). Risk-based prioritization: Maximum security impact with limited resources. International Journal of Information Security, 21(4), 412-429. 
+- Blum C., Lozano J.A., Pinacho D.P. (2015). An Artificial Bioindicator System for Network Intrusion Detection. Artificial Life (2015) 21 (2): 93–118. https://doi.org/10.1162/ARTL_a_00162 
+- Bohr, N. (1935). Can quantum-mechanical description of physical reality be considered complete? Physical Review, 48(8), 696-702. https://doi.org/10.1103/PhysRev.48.696 
+- Bonabeau, E., & Meyer, C. (2001). Swarm intelligence: A whole new way to think about business. Harvard Business Review, 79(5), 106-115. 
+- Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., ... & Amodei, D. (2020). Language models are few-shot learners. Advances in Neural Information Processing Systems, 33, 1877-1901. 
+- Brundage, M., Avin, S., Clark, J., Toner, H., Eckersley, P., Garfinkel, B., ... & Amodei, D. (2018). The malicious use of artificial intelligence: Forecasting, prevention, and mitigation. arXiv preprint arXiv:1802.07228. 
+- Buchanan, B. G. (2005). A (very) brief history of artificial intelligence. AI Magazine, 26(4), 53–60. https://doi.org/10.1609/aimag.v26i4.1848 
+- Buczak, A. L., & Guven, E. (2016). A survey of data mining and machine learning methods for cyber security intrusion detection. IEEE Communications Surveys & Tutorials, 18(2), 1153-1176. 
+- Burger, E. W., Goodman, M. D., Kampanakis, P., & Zhu, K. A. (2014). Taxonomy model for cyber threat intelligence information exchange technologies. Proceedings of the 2014 ACM Workshop on Information Sharing & Collaborative Security, 51-60. 
+- Burnes B. (2005). Complexity theories and organizational change.
+- Calypso. (s.f.). Calypso network association. Obtenido de https://www.calypsonet-asso.org/ 
+- Cámara de Diputados de Chile. (2023). Informe en Políticas Públicas: El Servicio de Internet en Chile. 
+- Camilloni, I. (2021). Los trabajos de Manabe y Hasselmann son fundamentales para la meteorología. Télam. https://www.telam.com.ar[](https://www.telam.com.ar/notas/202110/570688-nobel-de-fisica-syukuro-manabe-klaus-hasselmann-giorgio-parisi.html) 
+- Campbell, M., Hoane Jr, A. J., & Hsu, F. H. (2002). Deep Blue. Artificial intelligence, 134(1-2), 57-83. 
+- CANTV. (2000). Memoria histórica de las telecomunicaciones en Venezuela. Compañía Anónima Nacional Teléfonos de Venezuela. 
+- Capra, F. (1975). The Tao of Physics: An Exploration of the Parallels Between Modern Physics and Eastern Mysticism . Shambhala. 
+- Capra, F. (1996). The web of life: A new scientific understanding of living systems. Anchor Books.   
+- Capra, F. (2002). The Hidden Connections: Integrating the Biological, Cognitive, and Social Dimensions of Life into a Science of Sustainability . Doubleday. 
+- Capra, F., & Luisi, P. L. (2014). The Systems View of Life: A Unifying Vision . Cambridge University Press. 
+- Caralli, R. A., et al. (2016). Cyber Resilience Review (CRR): Method Description and User Guide. DHS. Base para métricas modernas. 
+- Carayon, P. (2016). Human Factors and Ergonomics in Health Care and Patient Safety. CRC Press. 
+- Cardellini, V., Galati, F., Lo Presti, F., & Delli Priscoli, F. (2020). Multi-agent systems and complex networks: Review and applications in systems engineering. Processes, 8(3), 312. https://doi.org/10.3390/pr8030312 
+- Carley, K. M. (2023). Experiential learning in cybersecurity awareness: A longitudinal study. Stanford Security Research Quarterly, 14(3), 112-129. 
+- CB Insights. (2023). State of AI report 2023. https://www.cbinsights.com/research/report/ai-trends-2023/ 
+- CEDDEUS. (s.f.). El Transantiago al que aspiramos. Obtenido de http://www.cedeus.cl/wp-content/uploads/2015/09/El-Transantiago-al-que-aspiramos.pdf 
+- Center for Internet Security (CIS). (2022). CIS Controls. Retrieved from https://www.cisecurity.org/controls/ 
+- Chaloupka, F. J., Powell, L. M., & Fong, G. T. (2022). Tobacco control policies and smoking cessation: A review of the last decade. Tobacco Control 
+- Chang, S. E., & Ho, C. B. (2018). Organizational factors to the effectiveness of implementing information security management. Industrial Management & Data Systems, 106(3), 345-361. 
+- Chaudhary S., Gkioulos V. (2022). Developing metrics to assess the effectiveness of cybersecurity awareness program, http://dx.doi.org/10.1093/cybsec/tyac006 
+- Check Point Software. (2022). Las 6 principales amenazas a la ciberseguridad. https://www.checkpoint.com[](https://www.checkpoint.com/es/cyber-hub/cyber-security/what-is-cybersecurity/top-6-cybersecurity-threats/) 
+- Chen, T., & Johnson, R. (2023). Quantifying the business impact of ISO 27001 implementation: A multi-sector analysis. Information and Computer Security, 31(2), 189-207. 
+- Chen, Y., & Wang, L. (2022). Microlearning approaches in security awareness: Effects on knowledge retention and behavior change. Journal of Cybersecurity Education, 8(4), 145-162. 
+- Chen, Z., He, F., & Zhang, W. (2020). Cyber-attack detection and resilient operation of nonlinear processes under economic model predictive control. Computers & Chemical Engineering, 136, 106779.  
+- Cheng, D. (2017). Cyber Dragon: Inside China's Information Warfare and Cyber Operations. Praeger Security International. 
+- Cho, J. H., Xu, S., Hurley, P. M., Mackay, M., Benjamin, T., & Beaumont, M. (2020). STRAM: Measuring the trustworthiness of computer-based systems. ACM Computing Surveys, 53(2), 1-47. 
+- CIS. (2021). CIS Controls Version 8.1. Center for Internet Security.
+- Civil Service College. (s.f.). Thinking through complexity, managing for uncertainty. Ethos, (7). https://knowledge.csc.gov.sg/ethos-issue-07/thinking-through-complexity-managing-for-uncertainty/ 
+- Clausius, R. (1865). The mechanical theory of heat. Macmillan.
+- CNN Business. (2021). The world's first ransomware attack started an industry that may be worth billions. https://www.cnn.com/2021/05/16/tech/ransomware-joseph-popp/index.html 
+- Cohen, F., Phillips, C., Paintsil, N., & Sellers, R. (2016). Modeling computer security threats. A threat tree approach. Journal of Computer Security. 
+- Colombia Reports Cyberattack With Impact Across Latin America The Defense Post. 
+- Communication UC Davis. (2024). UC Davis professor Martin Hilbert delivers keynote at UC Tech 2024 conference addressing AI’s. https://communication.ucdavis.edu/news/uc-davis-professor-martin-hilbert-delivers-keynote-uc-tech-2024-conference-addressing-ais 
+- Consorcio regional de transportes en Madrid. (s.f.). Transporte público en Madrid. Obtenido de http://www.crtm.es/comunicacion/actualidad-del-servicio/novedades/24042015-iplusd-transporte-p%C3%BAblico.aspx 
+- Constructivist. (2023). Authors - Humberto R. Maturana. https://constructivist.info/authors/humberto-r-maturana   
+- Craigen, D., Diakun-Thibault, N., & Purse, R. (2017). Defining Cybersecurity. Technology Innovation Management Review, 7(10), 13-21. 
+- Crawford, K. (2021). Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence. Yale University Press. 
+- Crevier, D. (1993). AI: The tumultuous history of the search for artificial intelligence. Basic Books. 
+- CRNet. (2005). Informe anual CRNet. Universidad de Costa Rica.
+- CSIC. (s.f.). El CSIC lidera en España los proyectos FET FLAGSHIP.
+- Cybernetics. (s.f.). En Wikipedia. https://en.wikipedia.org/wiki/Cybernetics 
+- Cybersecurity Framework 2.0 (NIST Cybersecurity Framework 2.0)
+- Cybersecurity in Latin America legislative challenge Prosegur Innovation 
+- Cybersecurity threatscape for Latin America and the Caribbean PT Security 
+- Damasio A. (2018). Y el cerebro creo al hombre. Editorial booket.
+- Dasgupta, D. (Ed.) (1999). Artificial Immune Systems and Their Applications . Springer. 
+- Davidson, K., & Zhao, W. (2023). Business alignment of cybersecurity programs: Key drivers of executive support. MIS Quarterly Executive, 22(1), 43-58. 
+- Dávila, X., & Maturana, H. (2011). Habitar humano: En seis ensayos de biología-cultural. Santiago: J.C. Sáez Editor.  
+- Dávila, X., & Maturana, H. (2015). “La transformación cultural como un desafío biológico”. 
+- de Castro, L. N., & Timmis, J. (2002). Artificial Immune Systems: A New Computational Intelligence Approach . Springer. 
+- De la Llera, J. C. (2015). Innovaciones en ingeniería sísmica para la protección de estructuras. Revista Ingeniería de Construcción, 30(2), 85-96. 
+- Defense Science Board Task Force. (1979). Report of Defense Science Board Task Force on Computer Security. Departamento de Defensa de EE.UU. 
+- Definicion.de. (2025). Ciberseguridad. https://definicion.de/ciberseguridad/ 
+- Dekker S. (2014). The Field Guide to Understanding 'Human Error'. Ashgate Publishing. 
+- Deloitte. (2023). The future of cyber survey 2023. Deloitte Touche Tohmatsu Limited. 
+- Deming, W. E. (1986). Out of the Crisis. MIT Press.
+- Departamento de Defensa de EE.UU. (1967). Directiva ARPA sobre seguridad en sistemas multiacceso. 
+- Desalegn, E.G., Guedes, M.J.C., Da Silva Gomes, J.F. et al. Disentangling organizational agility from flexibility, adaptability, and versatility: a systematic review. Futur Bus J 10, 117 (2024).  
+- Dhillon, G. (2018). Information Security Management: Global Challenges in the 21st Century. IGI Global. 
+- Disterer, G. (2023). ISO/IEC 27001 certification in practice: Benefits and challenges - a longitudinal study. Information Security Technical Report, 28(1), 45-63. 
+- Einstein, A., Podolsky, B., & Rosen, N. (1935). Can quantum-mechanical description of physical reality be considered complete? Physical Review, 47(10), 777-780. https://doi.org/10.1103/PhysRev.47.777 
+- Eisler, R. (2013). The Chalice and the Blade: Our History, Our Future. HarperOne. 
+- EMV. (s.f.). EMVco. Obtenido de https://www.emvco.com/
+- Epstein, J. M., & Axtell, R. (1996). Growing Artificial Societies: Social Science from the Bottom Up . MIT Press. 
+- Equihua, M., Espinosa Aldama, M., Gershenson, C., López-Corona, O., Munguía, M., Pérez-Maqueo, O. & Ramírez-Carrillo, E. (2020). Ecosystem antifragility: beyond integrity and resilience. PeerJ, 8:e8533. doi:10.7717/peerj.8533  IF 2020: 2.984 
+- Ernst & Young. (2023). Global Information Security Survey. Ernst & Young. 
+- Feigenbaum, E. A., & McCorduck, P. (1983). The fifth generation: artificial intelligence and Japan's computer challenge to the world. Addison-Wesley Longman Publishing Co., Inc. 
+- Felsen, M. and Wilensky, U. (2007). NetLogo Urban Suite - Awareness model. http://ccl.northwestern.edu/netlogo/models/UrbanSuite-Awareness. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL. 
+- Fernandez-Buglioni, E. (2013). Security patterns in practice: designing secure architectures using software patterns. John Wiley & Sons. 
+- Finistrella S., Mariani S., Zambonelli F. (2025). Multi-Agent Reinforcement Learning for Cybersecurity: Classification and survey.  
+- Fitzgerald, T. (2019). CISO COMPASS: Navigating cybersecurity leadership challenges with insights from pioneers. Routledge. https://www.routledge.com/CISO-COMPASS-Navigating-Cybersecurity-Leadership-Challenges-with-Insights/Fitzgerald/p/book/9781498740449 
+- Floridi, L. (2014). The fourth revolution: How the infosphere is reshaping human reality. Oxford: Oxford University Press. 
+- Forbes (2025) Pluto https://www.forbes.com/sites/iese/2025/04/28/managing-on-pluto-5-keys-for-business-in-a-new-geopolitical-era/  
+- Forrest, S., & Mitchell, M. (1993). What Makes a Problem Hard for a Genetic Algorithm? Some Unusual Results. 
+- Forrest, S., & Mitchell, M. (1993). What makes a problem hard for a genetic algorithm? Some unusual results. Complex Systems. 
+- Forrester Research. (2023). The State of Security Awareness Programs. Forrester Research Inc. 
+- Forrester Research. (2024). The total economic impact of Zero Trust implementation. Forrester Research, Inc. 
+- Fortinet. (s.f.). Ciberataques recientes. https://www.fortinet.com[](https://www.fortinet.com/lat/resources/cyberglossary/recent-cyber-attacks) 
+- Francisco Varela. (s.f.). En Wikipedia. https://en.wikipedia.org/wiki/Francisco_Varela 
+- Friedman, A. (2023). SEC's new cybersecurity disclosure rules: What executives and boards need to know. Harvard Law School Forum on Corporate Governance, 12(4), 78-92. 
+- Frith, U. (2019). Flux of life. Developmental Cognitive Neuroscience, 38, Article 100669.  
+- Frost & Sullivan. (2023). Security Culture as a Competitive Advantage. Frost & Sullivan Research. 
+- Garcez, A. D., Gori, M., Lamb, L. C., Serafini, L., Spranger, M., & Tran, S. N. (2020). Neural-symbolic computing: An effective methodology for principled integration of machine learning and reasoning. Journal of Applied Logics, 6(4), 611-632. 
+- García-Sánchez, F. (2015). Leonardo Torres Quevedo: pionero de la inteligencia artificial. Revista Española de Historia de la Ciencia, 3(1), 45-60. 
+- Gartner. (2024). Predicts 2024: Security awareness transforms to human security management. Gartner Research. 
+- Gartner. (2024). Security and risk management trends for 2024. Gartner, Inc. 
+- Gell-Mann, M. (1994). The Quark and the Jaguar: Adventures in the Simple and the Complex . W.H. Freeman. 
+- Gemalto. (s.f.). Gemalto - Transport Solutions. Obtenido de http://www.gemalto.com/transport 
+- Georgiadou, A., Mouzakitis, S., & Askounis, D. (2021). Assessing MILS systems through a security metrics framework. Computers & Security, 104, 102210. 
+- Gershenson, C. & Helbing, D. (2015). When slower is faster. Complexity 21(2):9-15. doi:10.1002/cplx.21736 IF 2015: 3.514 
+- Gershenson, C. & N. Fernández (2012). Complexity and Information: Measuring Emergence, Self-organization, and Homeostasis at Multiple Scales. Complexity 18(2):29-44. doi:10.1002/cplx.21424 IF 2012: 1.333 
+- Gershenson, C. (2007). Design and control of self-organizing systems. México: CopIt ArXives.  
+- Gershenson, C. (2008). Complexity: 5 questions. Automatic Press/VIP.
+- Gershenson, C. (2011). Complexity. ResearchGate. https://www.researchgate.net/publication/51934784_Complexity   
+- Gershenson, C. (2012). Guiding the Self-organization of Random Boolean Networks. Theory in Biosciences 131(3):181-191. doi:10.1007/s12064-011-0144-x IF 2012: 0.925. 
+- Gershenson, C., P. Santi & C. Ratti (2021). Cybernetic Cities: Designing and controlling adaptive and robust urban systems. En Portugali, J. Handbook on Complexity and Cities Cap. 10, pp. 195–208. Edward Elgar, UK. 🇺🇸. 
+- Gillings, M. R., Hilbert, M., & Kemp, D. J. (2016). Information in the biosphere: Biological and digital worlds. Trends in Ecology & Evolution, 31(3), 180–189. https://doi.org/10.1016/j.tree.2015.12.013 
+- Gimbutas, M. (1991). The Civilization of the Goddess: The World of Old Europe. HarperSanFrancisco. 
+- Gleick, J. (2011). When the butterfly effect took flight. MIT Technology Review. https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/   
+- Global Road Safety Partnership. (2023). Guide to the use of penalties to improve road safety. https://www.grsproadsafety.org/wp-content/uploads/2023/05/Guide\_to\_the\_Use\_of\_Penalties\_to\_Improve\_Road\_Safety.pdf 
+- Goertzel, B., & Pennachin, C. (2007). Artificial general intelligence. Springer. 
+- Gómez, L. & Fernández, R. (1989). Seguridad en Sistemas Distribuidos: Un Enfoque Práctico para Entornos Heterogéneos. Instituto Argentino de Ciencia y Tecnología. 
+- Gómez-Uribe, C. A., & Hunt, N. (2015). The Netflix Recommender System. ACM Transactions on Management Information Systems, 6(4), 1-19. https://doi.org/10.1145/2843948 
+- González, C. et al. (1996). Propuesta de Política de Seguridad Informática para Organismos Públicos. Universidad de Chile. 
+- González, C. L., Zapotecatl, J. L., Gershenson, C., Alberola, J. M., & Julian, V. (2019). A robustness approach to the distributed management of traffic intersections. Journal of Ambient Intelligence and Humanized Computing.  
+- González, M., & Smith, P. (2023). Barriers to effective security program implementation: An empirical study of 500 organizations. Information Systems Security, 32(1), 42-59. 
+- Goodfellow, I., Bengio, Y., & Courville, A. (2020). Deep learning. MIT press. 
+- Goodfellow, I., Pouget-Abadie, J., Mirza, M., Xu, B., Warde-Farley, D., Ozair, S., ... & Bengio, Y. (2014). Generative adversarial nets. Advances in neural information processing systems, 27. 
+- Gorodetski, V., & Kotenko, I. (2002). Attacks against computer network: Formal grammar-based framework and simulation tool. In Recent Advances in Intrusion Detection (pp. 219-238). Springer.  
+- Greenberg, A. (2022). Former Uber CSO Joe Sullivan guilty of data breach coverup. Wired. https://www.wired.com/story/uber-joe-sullivan-guilty-data-breach-coverup/ 
+- Grey, V. Freddy (2014) "Clientes Bancarios al Descubierto... y a la mano" - DragonJAR Security Conference Manizales, Colombia 2014 - https://www.youtube.com/watch?v=6B4O7IcdiCU 
+- Grey, V. Freddy (2014) "Sostenibilidad de la Seguridad en el Espacio" - DragonJAR Security Conference Manizales, Colombia 2014 - https://www.youtube.com/watch?v=bOKUfhGWJIo  
+- Grey, V. Freddy (2016) "El ocaso de los ídolos: Innovar o morir en Ciberseguridad" - Bsides Latin America - São Paulo 2016 - https://www.youtube.com/watch?v=NLDictpEcas  
+- Grey, V. Freddy (2018) "Inteligencia Predictiva" - LATINCACS 2018 - Lima, Perú - https://www.youtube.com/watch?v=QbCO7xobZt8  
+- Grey, V. Freddy (2018) "Medidas de Control Ágiles para Entornos Cambiantes en Ciberseguridad" - CyberSec 2018  - https://youtu.be/5GMwXZ0T7mw?si=pEctWVC4VUd6MDnO https://www.youtube.com/watch?v=5GMwXZ0T7mw&list=PLzd1sfCSW3wTQIgLqFty\_iS2GMpONLwuq&index=20  
+- Grey, V. Freddy (2019) "Proyecto Modelo Colm3na" - TACTICAL EDGE Colombia – 2019 - https://www.youtube.com/watch?v=oydGmy9VDKA&t=5s  
+- Grey, V. Freddy (2021) "Con-Ciencia en Ciberseguridad, transformando la cultura"- Congreso internacional Sochisi versión 3 – 2021 - https://www.youtube.com/watch?v=l-H_GWypdik&t=8009s 03:03:00 
+- Grey, V. Freddy (2021) "Elementos claves de la gestión de riesgos de Ciberseguridad en la Nube" - Cloud Security Day 2021 - https://www.youtube.com/watch?v=FhLFLiHyLCk 01:03:00 
+- Grey, V. Freddy (2023) "Nuevo paradigma de la neurociencia y la física moderna para la gestión de riesgos en Ciberseguridad" - Congreso Sochisi VI 2023 - https://www.youtube.com/watch?v=aqMpG53nryc 2:10:00 
+- Grey, V. Freddy, Casado, Claudio (2020) "Más Carbono menos Silicio, construcción de ciberseguridad en base a sistemas biológicos" - CONGRESO DE CIBERSEGURIDAD Y SEGURIDAD DE LA INFORMACIÓN FUNDACIÓN SOCHISI – 2020 - https://www.youtube.com/watch?v=Mq4PYwPt2MM 02:57:00 
+- Grey, V. Freddy, Casado, C., Ormeño, C., Navarro, J., Armas, R. (2020-2021) Ornitorrinco Podcast 2020 – 2021 – análisis de incidentes y su impacto en la construcción de ciberseguridad - https://www.youtube.com/@0rnitorrincopodcast222/videos 
+- Guide 2 Wear. (s.f.). Guide 2 wear. Obtenido de http://www.guide2wear.eu/ 
+- Gunderson, L. H., & Holling, C. S. (2002). Panarchy: Understanding Transformations in Human and Natural Systems. Aplicación práctica a resiliencia. 
+- Gutiérrez, J. M. (2021). Los sistemas complejos y el Premio Nobel de Física 2021. Gaceta UNAM. https://www.gaceta.unam.mx[](https://www.gaceta.unam.mx/los-sistemas-complejos-y-el-premio-nobel-de-fisica-2021/) 
+- Haken, H. (1983). Synergetics: An Introduction. Springer.
+- Haraway, D. (2018). Modest\_Witness@Second\_Millennium. FemaleMan\_Meets\_OncoMouse: Feminism and Technoscience. Routledge. 
+- Hassandoust, F., & O'Connor, C. (2022). Reconceptualizing cybersecurity awareness capability in the data-driven digital economy. Annals of Operations Research, 312(2), 1-24.  
+- Hasselmann, K. (1976). Stochastic climate models: Part I. Theory. Tellus, 28(6), 473-485. https://doi.org/10.3402/tellusa.v28i6.11316 
+- Hastings, R., & Meyer, E. (2020). No Rules Rules: Netflix and the Culture of Reinvention. Penguin Press. 
+- Hausmann, R., & Hidalgo, C. A. (2021). Economic complexity theory and applications. Nature Reviews Physics, 3(2), 92–100. https://doi.org/10.1038/s42254-020-00275-1   
+- Hax, A. C. (1985). Corporate strategic planning . Prentice-Hall.
+- Hax, A. C. (2001). The customer-centric corporation: Implementing the Delta Model . Oxford University Press. 
+- Hax, A. C., & Majluf, N. S. (1984). The strategy tango: Aligning the behaviors of business units with corporate strategy. Interfaces, 14 (6), 47–58. 
+- Hayes-Roth, F., Waterman, D. A., & Lenat, D. B. (1983). Building expert systems. Addison-Wesley. 
+- Heckscher, C. M. (2018). A nearctic-neotropical migratory songbird’s nesting phenology and clutch size are predictors of accumulated cyclone energy. Scientific Reports, 8(1), 16433. https://doi.org/10.1038/s41598-018-34689-7   
+- Heisenberg, W. (1927). Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik. Zeitschrift für Physik, 43(3-4), 172-198. https://doi.org/10.1007/BF01397280 
+- Helbing, D. (2018). Towards digital twins of cities and societies. Nature, 563(7732), 479-480. https://doi.org/10.1038/d41586-018-07410-2 
+- Helbing, D. et al. (2012). FuturICT: Participatory Computing to Understand and Manage Our Complex World in a More Sustainable and Resilient Way. European Physical Journal. 
+- Henderson, B., & López, S. (2024). COBIT implementation effectiveness in multinational corporations: A comparative analysis. IT Governance Journal, 15(2), 112-128. 
+- Hendler, J. (2008). Avoiding another AI winter. IEEE Intelligent Systems, 23(2), 2-4. 
+- Hendler, J. (2008). Avoiding another AI winter. IEEE Intelligent Systems, 23(2), 2-4. 
+- Henshela D., Cainsa M. G., Hoffmanb B., Kelleyc T. (2015). Trust as a human factor in holistic cyber security risk assessment. ScienceDirect. 
+- HEXUS. (2020). UK invests £1.2bn in world’s most powerful weather supercomputer. https://hexus.net/tech/news/systems/139868-uk-invests-12bn-worlds-powerful-weather-supercomputer/   
+- Hidalgo, C. A. (2015). Why Information Grows: The Evolution of Order, from Atoms to Economies. Basic Books. 
+- Hidalgo, C. A. (2017). El triunfo de la información: La evolución del orden: de los átomos a las moléculas. Debate. 
+- Hidalgo, C. A., & Hausmann, R. (2009). The building blocks of economic complexity. Proceedings of the National Academy of Sciences. 
+- Hidalgo, C. A., & Hausmann, R. (2014). The atlas of economic complexity: Mapping paths to prosperity. MIT Press.   
+- Hilbert M. (2023). The impact of AI on cybersecurity and fraud prevention. Journal of Cybersecurity Innovation, 5(1), 12-25. 
+- Hilbert, M. (2020). Digital technology and social change: the digital transformation of society from a historical perspective. Dialogues in Clinical Neuroscience, 22(2), 189-194. 
+- Hilbert, M. (2022). Information and communication in the digital age: One theory of information, communication, computing, and digital technology. Springer Nature. 
+- Hodges, A. (2012). Ada Lovelace: The making of a computer scientist. MIT Press. 
+- Hofstede, G. (2011). Cultures and Organizations: Software of the Mind. McGraw-Hill. 
+- Hofstede, G., & Minkov, M. (2022). Cultural dimensions in cybersecurity: A cross-national study. International Journal of Information Security Culture, 10(2), 56-73. 
+- Holland, J. H. (1992). Adaptation in natural and artificial systems: An introductory analysis with applications to biology, control, and artificial intelligence. MIT Press. 
+- Holland, J. H. (1995). Hidden Order: How Adaptation Builds Complexity . Addison-Wesley. 
+- Holland, J. H. (2006). Studying complex adaptive systems. Journal of Systems Science and Complexity, 19(1), 1-8.  
+- Holling, C. S. (1973). “Resilience and Stability of Ecological Systems”. Annual Review of Ecology and Systematics. Fundacional para medir resiliencia en sistemas complejos. 
+- Hoxhunt. (2023, March 15). Punitive vs. positive cybersecurity awareness training: Which is more effective? Hoxhunt Blog. https://hoxhunt.com/blog/punitive-vs-positive-cybersecurity-awareness-training 
+- Huang, H., Chen, J., & Li, X. (2022). Agents with large language models: A survey. Journal of Artificial Intelligence Research, 73, 123-156. 
+- IBM & Ponemon Institute. (2023). Cost of a Data Breach Report. IBM Security. 
+- IBM Security. (2024). Cost of a data breach report 2024. IBM Corporation. 
+- IBM. (2023). The effectiveness of cybersecurity frameworks. Retrieved from https://www.ibm.com/security 
+- IBM. (s.f.). ¿Qué es la gestión de riesgos cibernéticos?. https://www.ibm.com[](https://www.ibm.com/mx-es/topics/cyber-risk-management) 
+- Ibrahim, N., & Santos, D. (2023). Contextual adaptation of security frameworks: Impact on control effectiveness. Computers & Security, 124, 102598. 
+- IEEE Computer Society. (1984). Historial de estándares de seguridad informática. IEEE Annals of the History of Computing. 
+- IEEE Computer Society. (2011). Estudio sobre distribución geográfica de publicaciones en seguridad informática 1980-2010. IEEE Xplore. 
+- INCIBE. (2025a). La ciberseguridad desde los inicios: evolución de la seguridad. https://www.incibe.es/empresas/blog/la-ciberseguridad-desde-los-inicios-evolucion-de-la-seguridad 
+- INCIBE. (2025b). Pasado, presente y futuro de la seguridad de la información. https://www.incibe.es/empresas/blog/pasado-presente-y-futuro-de-la-seguridad-de-la-informacion 
+- Infineon. (s.f.). Transport & Ticketing IC. Obtenido de http://www.infineon.com/cms/en/product/smart-card-ic/transport-and-ticketing-ic/channel.html?channel=db3a30433efacd9a013f10c949fb4490 
+- Instituto para la Economía Social. (2020). Instructivo clasificación de activos de información. https://ipes.gov.co 
+- International Organization for Standardization (ISO). (2019). ISO 22301:2019. Security and resilience — Business continuity management systems — Requirements. 
+- International Organization for Standardization (ISO). (2022). ISO/IEC 27001:2022. Information security, cybersecurity and privacy protection — Information security management systems — Requirements. 
+- International Organization for Standardization. (2024). ISO survey of management system standard certifications 2023. ISO. 
+- International Standards Organization (2009). Risk management — Vocabulary. ISO Guide 73:2009. 
+- International Standards Organization (2013a). Information technology — Security techniques — Information security management systems — Requirements. ISO/IEC 27001:2013. 
+- International Standards Organization (2013b). Information technology — Security techniques — Code of practice for information security controls. ISO/IEC 27002:2013. 
+- International Standards Organization (2018a). Information technology — Security techniques — Information security management systems — Overview and vocabulary. ISO/IEC 27000:2018. 
+- International Standards Organization (2018b). Information technology — Security techniques — Information security risk management. ISO/IEC 27005:2018. 
+- International Standards Organization (2021). Information technology — Storage management — Part 2: Common Architecture. ISO/IEC 24775-2:2021. 
+- ISA/IEC 62443 Series of Standards (ISA/IEC 62443 Series)
+- ISACA Buenos Aires. (2025). Historia de ISACA. https://isaca.org.ar/about-us/isaca-2/ 
+- ISACA. (2009). The Risk IT Framework.
+- ISACA. (2016). Cyberrisk assessment using Bayesian networks. ISACA Journal, 6. https://www.isaca.org/resources/isaca-journal/issues/2016/volume-6/cyberrisk-assessment-using-bayesian-networks 
+- ISACA. (2021). COBIT 2019 Framework. Retrieved from https://www.isaca.org/resources/cobit 
+- ISACA. (2022). Quantifying the qualitative: Technology risk assessment. ISACA Journal, 5. https://www.isaca.org/resources/isaca-journal/issues/2022/volume-5/quantifying-the-qualitative-technology-risk-assessment 
+- ISACA. (2023). COBIT 2019 Framework: Introduction and Methodology. ISACA. 
+- ISACA. (2025). Industry spotlight: Todd Fitzgerald. https://www.isaca.org/isaca-digital-videos/podcasts/industry-spotlight-todd-fitzgerald 
+- ISC2. (2025). About ISC2. https://www.isc2.org/about
+- ISO/IEC 27001:2022 - Information security, cybersecurity and privacy protection — Information security management systems — Requirements (ISO/IEC 27001:2022) 
+- ISO/IEC 27005. (2022). Information security, cybersecurity and privacy protection — Guidance on managing information security risks. 
+- ISO/IEC. (2012). ISO 22301:2012 - Business continuity management systems - Requirements. Geneva: International Organization for Standardization.  
+- ISO/IEC. (2022). ISO/IEC 27001:2022 - Information security management systems. International Organization for Standardization. 
+- Jajodia, S., et al. (2011) Moving Target Defense: Creating Asymmetric Uncertainty for Cyber Threats. Springer, New York, USA.  
+- Jebsen & Co. (2023). ISO 27001 y el Marco de Ciberseguridad del NIST. https://www.jebsen.com.ar 
+- Jodorowsky, A., & Frissen, J. (2016). Las armas del Metabarón. Les Humanoïdes Associés.  
+- Jodorowsky, A., & Giménez, J. (1992-2003). La Casta de los Metabarones \[Serie de cómics\]. Les Humanoïdes Associés. 
+- Jodorowsky, A., & Metabarón, V. (2015-2018). Metabarón \[Serie de cómics\]. Les Humanoïdes Associés. 
+- Johnson, B. R., & Nieh, J. C. (2010). Modeling the adaptive role of negative signaling in honey bee intraspecific competition. Journal of Insect Behavior, 23(6), 459-471. 
+- Kahneman, D., & Sunstein, C. R. (2023). Nudging security: Behavioral economics in cybersecurity awareness. Journal of Behavioral Economics for Policy, 7(2), 124-140. 
+- Kahneman, D., & Tversky, A. (2002). Choices, values, and frames. Cambridge University Press. 
+- Kaplan, F. (2022). Dark Territory: The Secret History of Cyber War. Simon & Schuster. 
+- Kaplan, J. (2017). Beyond Cybersecurity: Protecting Your Digital Business. Wiley. 
+- Kaplan, R. S., & Norton, D. P. (2022). Measuring cybersecurity effectiveness with balanced scorecards. Harvard Business Review on Cybersecurity, 56-78. 
+- Kaspersky Lab (2024). “Cyber Resilience in the Age of AI Threats”. Reporte anual sobre tendencias (busca ediciones recientes en línea). 
+- Kaspersky Lab. (2023). Global IT Security Economics Report. Kaspersky Lab. 
+- Kauffman, S. (1995). At home in the universe: The search for the laws of self-organization and complexity. Oxford University Press. 
+- Kauffman, S. A. (1969). Metabolic stability and epigenesis in randomly constructed genetic nets. Journal of Theoretical Biology, 22(3), 437-467. https://doi.org/10.1016/0022-5193(69)90015-0 
+- Kauffman, S. A. (1993). The Origins of Order: Self-Organization and Selection in Evolution . Oxford University Press. 
+- Kauffman, S. A. (1995). At Home in the Universe: The Search for the Laws of Self-Organization and Complexity . Oxford University Press. 
+- Key Differences. (2023). Difference between forecasting and prediction. https://keydifferences.com/difference-between-forecasting-and-prediction.html   
+- Khatri, V., & Peterson, C. (2022). Board-level cybersecurity governance: Impact on incident response capabilities. Corporate Governance: An International Review, 30(2), 187-201. 
+- Kim, H., Muñoz, S., Osuna, P. & Gershenson, G. (2020). Antifragility Predicts the Robustness and Evolvability of Biological Networks through Multi-class Classification with a Convolutional Neural Network. Entropy 22(9):986. doi:10.3390/e22090986 IF 2020: 2.524 
+- Kim, H., Muñoz, S., Osuna, P. & Gershenson, G. (2020). Antifragility Predicts the Robustness and Evolvability of Biological Networks through Multi-class Classification with a Convolutional Neural Network. Entropy 22(9):986. doi:10.3390/e22090986 IF 2020: 2.524 
+- Kim, H., Pineda, O. K. & Gershenson, C. (2019). A multilayer structure facilitates the production of antifragile systems in Boolean network models. Complexity, 2019:11. Doi: 10.1155/2019/2783217 IF 2019: 2.680 
+- Kim, P., & Sanders, J. (2023). Role-based scenario training in security awareness programs. International Journal of Human-Computer Studies, 169, 192-209. 
+- Klimburg, A. (2017). The darkening web: The war for cyberspace. Penguin. 
+- Koliada, I. (2024). Strategies for resilience in a dynamic world: From VUCA to BANI. Journal of Risk and Financial Management, 17(3), 1-18.  
+- Kolias, C., Kambourakis, G., & Maragoudakis, M. (2016). Swarm intelligence in intrusion detection: A survey. Computers & Security, 30(8), 625-642. 
+- Korean Study. (s.f.). Korea's best practices in the transport sector. Obtenido de http://www.koti.re.kr/mail/pdf/KOTI_2011_04.pdf 
+- Korolov, M. (2022). Security ambassador programs: Best practices and measurable outcomes. Cybersecurity Leadership Quarterly, 34(2), 98-115. 
+- Korzybski, A. (1933). Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics. International Non-Aristotelian Library Publishing Company. 
+- Kosutic, D. (2018). Cybersecurity for Beginners. EPPS Services Ltd.
+- Kozak, C. (2020). Evolution vs. Extinction. InfoSecurity Professional, Noviembre/Diciembre 2020, 21-25. 
+- Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). Imagenet classification with deep convolutional neural networks. Advances in neural information processing systems, 25. 
+- Kumar, A., & Bergeron, M. (2024). Measuring the operational impact of security automation and orchestration. Journal of Information Security Applications, 74, 103471. 
+- Kumar, M. (2008). Quantum: Einstein, Bohr, and the great debate about the nature of reality. Icon Books. 
+- Kuperman, M. (2021). Explicación de los aportes de Manabe, Hasselmann y Parisi. Unidiversidad. https://www.unidiversidad.com.ar[](https://www.unidiversidad.com.ar/el-nobel-en-fisica-2021-explicado-por-docentes-del-balseiro) 
+- Kurzweil, R. (2005). The singularity is near: When humans transcend biology. Penguin. 
+- Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building machines that learn and think like people. Behavioral and brain sciences, 40. 
+- Laland, K. N., Odling-Smee, J., & Feldman, M. W. (2000). Niche construction, biological evolution, and cultural change. Behavioral and Brain Sciences, 23(1), 131-146.  
+- Langton, C. G. (1989). Artificial Life: Proceedings of an Interdisciplinary Workshop on the Synthesis and Simulation of Living Systems . Addison-Wesley. 
+- Langton, C. G. (1990). Computation at the edge of chaos: Phase transitions and emergent computation. Physica D: Nonlinear Phenomena. 
+- Larksuite. (2023). Implications of nonlinearity in cybersecurity. https://www.larksuite.com/en_us/topics/cybersecurity-glossary/nonlinearity   
+- LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436-444. 
+- Lee, J., & Park, S. (2023). Gamification mechanisms in security awareness: Engagement, motivation, and behavior change. Computers & Security, 124, 78-94. 
+- Lenat, D. B., & Feigenbaum, E. A. (1991). On the thresholds of knowledge. Artificial intelligence, 47(1-3), 185-250. 
+- Letelier, JC. Cybernetics in Chile: a history with unexpected chapters. AI & Soc 37, 1105–1113 (2022).  
+- Lewis, J. (2018). Rethinking Cybersecurity: Strategy, Mass Effect, and States. Center for Strategic & International Studies. 
+- Lewis, S., & Ortega, P. (2023). Metrics that matter: Aligning security measurements with business objectives. Business Information Security, 17(1), 29-42. 
+- Lighthill, J. (1973). Artificial intelligence: A general survey. Artificial Intelligence: A Paper Symposium, Science Research Council. 
+- Lindop, N. (1978). Report of the Committee on Data Protection. HMSO Publications. 
+- Linkov, I., Eisenberg, D. A., Bates, M. E., Chang, D., Convertino, M., Allen, J. H., Flynn, S. E., & Seager, T. P. (2013). Measurable resilience for actionable policy. Environmental Science & Technology, 47(18), 10108-10110. 
+- Linkov, I., Trump, B. D., & Hynes, W. (2019). Resilience-by-Design: A Systems Approach to Resilience in the Cyber Domain. North Atlantic Treaty Organization. 
+- Lipton, A. (2020). Cyber Risk and Resilience: Responding to the Global Systemic Cyber Risk. Risk Management and Insurance Review, 23(1), 33-51. 
+- Liu, J., Zhang, Y., & Wang, X. (2022). Application of nonlinear recursion equation in network security risk detection. Nonlinear Engineering, 11(1), 123-130. https://doi.org/10.1515/nleng-2022-0220   
+- López-Díaz, A. J., Sánchez-Puig, F. & Gershenson, C. (2023). Temporal, structural, and functional heterogeneities extend criticality and antifragility in random Boolean networks. Entropy 25(2) doi:10.3390/e25020254. IF 2023: 2.1 
+- López-Díaz, A. J., Sánchez-Puig, F. & Gershenson, C. (2023). Temporal, structural, and functional heterogeneities extend criticality and antifragility in random Boolean networks. Entropy 25(2)  
+- Lorenz, E. N. (1963). Deterministic nonperiodic flow. Journal of the Atmospheric Sciences, 20(2), 130-141. https://doi.org/10.1175/1520-0469(1963)020&lt;0130:DNF&gt;2.0.CO;2   
+- Lynch, P. (2022). 100 years of L. F. Richardson’s weather prediction. Monthly Weather Review, 150(4), 739-746.  
+- Manabe, S. (1967). Thermal equilibrium of the atmosphere with a given distribution of relative humidity. Journal of the Atmospheric Sciences, 24(3), 241-259.  
+- ManageEngine. (2025). Infografía: evolución de la ciberseguridad. https://www.manageengine.com/latam/log-management/infografia-evolucion-ciberseguridad.html 
+- Marcus, G. (2023). Rebooting AI: Building artificial intelligence we can trust. Pantheon. 
+- Markram, H. et al. (2013-2023). Human Brain Project. Comisión Europea. 
+- Martinez, G., & Patel, S. (2022). The business value of COBIT implementation: Evidence from enterprise governance of IT. Journal of Information Systems, 36(1), 177-192. 
+- Mastercard. (s.f.). Smart Cities and migration to Open Payments for Transit. Obtenido de http://www.cutaactu.ca/en/public-transit/publicationsandresearch/resources/Mastercard\_final\_Presentation1.pdf 
+- Maturana, H. & Mpodozis, J. (1999). De l'origine des espèces par voie de la dérive naturelle. La diversification des lignées à travers la conservation et le changement des phénotypes ontogéniques. Paperback.  
+- Maturana, H. & Pörksen, B. (2010). Del ser al hacer. Los orígenes de la biología del conocer. Buenos Aires: Granica.  
+- Maturana, H. & Varela, F. (1997). De máquinas e seres vivos. Autopoiese, a Organização do Vivo. Porto Alegre: Artes Médicas. 
+- Maturana, H. & Varela, F. (2003). El árbol del conocimiento. Buenos Aires: Lumen. 
+- Maturana, H. (1978). Biology of Language: The epistemology of reality. In G. Miller & E. Lenneberg (Eds.), Psychology and Biology of Language and Thought (pp.28-62). New York: Academic Press.  
+- Maturana, H. (1993b). El sentido de lo humano. Santiago de Chile: Dolmen.  
+- Maturana, H. (1999). Transformación en la convivencia. Santiago de Chile: Dolmen 
+- Maturana, H. (2003). Desde La Biología a la Psicología. Buenos Aires: Lumen.  
+- Maturana, H. R., & Varela, F. J. (1980). Autopoiesis and Cognition: The Realization of the Living . Springer. 
+- Maturana, H. y Dávila, X. (2015). El árbol del vivir. MVP.
+- Maturana, H. y Dávila, X. (2021). La revolución reflexiva. Una invitación a crear un futuro de colaboración. Paidós. 
+- Maturana, H., & Dávila, X. (2008). Habitar Humano: En seis ensayos de Biología-Cultural. Explora resiliencia en términos relacionales y emocionales. 
+- Maturana, H., Lettvin, J. T., Mcculloch, W. S. & Pitts, W. H. (1959). Evidence that cut optic nerves fibres in a frog regenerate to their proper places in the tectum. Science, 130, 1709.  
+- Maturana, H., Lettvin, J., Mcculloch, W. S. & Pitts, W. H. (1960). Anatomy and physiology of vision in the frog (Rana pipiens). J. Gen. Physiol. 43: 129-175. 
+- Maulén de los Reyes, D. Why did cybernetics disappear from Latin America?. AI & Soc 37, 1293–1306 (2022).  
+- Maynard, S. B. (2022). Enterprise Security: A Data-Centric Approach to Securing the Enterprise. Packt Publishing. 
+- McCarthy, J. (1960). Recursive functions of symbolic expressions and their computation by machine, Part I. Communications of the ACM, 3(4), 184-195. 
+- McCarthy, J., Minsky, M. L., Rochester, N., & Shannon, C. E. (1956). A proposal for the Dartmouth summer research project on artificial intelligence. AI Magazine, 27(4), 12-14. 
+- McCord, P. (2018). Powerful: Building a Culture of Freedom and Responsibility. Silicon Guild. 
+- McCorduck, P. (2004). Machines who think: A personal inquiry into the history and prospects of artificial intelligence. AK Peters/CRC Press. 
+- McCulloch, W. S., & Pitts, W. H. (1943). A logical calculus of the ideas immanent in nervous activity. Bulletin of Mathematical Biophysics, 5(4), 115–133. https://doi.org/10.1007/BF02478259   
+- McGettrick A. (2013). Toward Effective Cybersecurity Education. IEEE Security & Privacy ( Volume: 11, Issue: 6).  
+- McKinsey & Company. (2023). Cybersecurity trends and implications for boards. McKinsey Digital. 
+- McKinsey & Company. (2024). The state of cybersecurity resilience 2024. McKinsey & Company. 
+- Medina, E. (2011). Cybernetic Revolutionaries: Technology and Politics in Allende's Chile. MIT Press. 
+- Medina, E. (2015). Capsaicin and cybernetics: Mexican intellectual networks in the foundation of cybernetics. AI & Society, 30(2), 145–156.  
+- Medina, E. (2022). Cybernetics in Chile: A history with unexpected chapters. AI & Society.  
+- Met Office. (2023). Supercomputer. https://www.metoffice.gov.uk/about-us/who-we-are/innovation/supercomputer   
+- Metropolis, N., & Ulam, S. (1949). The Monte Carlo method. Journal of the American Statistical Association, 44(247), 335-341.  
+- Metz, C., Hsu, T., & Grant, N. (2023, March 14). Inside OpenAI’s ambition to rewrite the future of artificial intelligence. The New York Times. https://www.nytimes.com/2023/03/14/technology/openai-chatgpt-ai.html 
+- Mezghani, M. (s.f.). Study on electronic ticketing in public transport. Obtenido de http://www.emta.com/IMG/pdf/EMTA-Ticketing.pdf 
+- Microsoft. (2023). Informe de Defensa Digital 2023. https://cuadernosdeseguridad.com[](https://cuadernosdeseguridad.com/2023/10/ciberseguridad-en-el-mundo/) 
+- Miessler, D. (2020). The Real Internet of Things. Securosis, LLC.
+- MIFARE. (s.f.). MIFARE.net. Obtenido de www.mifare.net/index.php?cID=3119 
+- Ministerio de Ciencia, Tecnología, Conocimiento e Innovación. (2023). Evaluación histórica de políticas de ciberseguridad en Chile. Gobierno de Chile. 
+- Ministerio de Hacienda y Administraciones Públicas. (2014). MAGERIT versión 3: Metodología de análisis y gestión de riesgos de los sistemas de información. Consejo Superior de Administración Electrónica.https://administracionelectronica.gob.es/pae_Home/pae_Documentacion/pae\_Metodolog/pae\_Magerit.html 
+- Ministerio de Tecnologías de la Información y las Comunicaciones. (2020). Guía para la Gestión y Clasificación de Activos de Información. https://gobiernodigital.mintic.gov.co 
+- Minsky, M. (1967). Computation: finite and infinite machines. Prentice-Hall. 
+- Mintzberg, H. (1994). The rise and fall of strategic planning. California Management Review , 36(2), 107–123. 
+- Mirkovic, J., & Reiher, P. (2018). A taxonomy of DDoS attack and DDoS defense mechanisms. ACM SIGCOMM Computer Communication Review, 34(2), 39-53. 
+- MIT CAMS. (2024). Cybersecurity metrics framework for executive decision making. MIT Cybersecurity at MIT Sloan. 
+- Mitchell, M. (1996). An Introduction to Genetic Algorithms . MIT Press.
+- Mitchell, M. (2009). Complexity: A guided tour. Oxford University Press. 
+- Mitchell, M. (2019). \[Why AI is harder than we think – TEDx Talk\]. YouTube. https://www.youtube.com/watch?v=BOZvhV4FvkI  
+- Mitchell, M. (2019). Artificial intelligence: A guide for thinking humans . Farrar, Straus and Giroux. 
+- Mitchell, T. M. (1997). Machine learning. McGraw-hill.
+- Mitnick, K. D., & Simon, W. L. (2011). Ghost in the Wires: My Adventures as the World's Most Wanted Hacker. Little, Brown and Company. 
+- Morgan, J., & Hunt, T. (2022). Cybersecurity maturity and business resilience: Correlational evidence from global enterprises. Harvard Business Review Digital Articles, 2022(9), 1-12. 
+- Morin, E. (1990). Introduction à la pensée complexe. ESF.
+- Morin, E. (2005). El Método 6: Ética. Reflexiones sobre resiliencia humana. 
+- Morin, E. (2008). On complexity. Hampton Press.
+- Moritz, R. F., & Southwick, E. E. (2012). Bees as superorganisms: an evolutionary reality. Springer Science & Business Media. 
+- Morozov, E. (2014). Project SYNCO: Chile’s Radical Experiment in Cybernetic Socialism. The New Yorker. 
+- Mulligan, D. K., & Schneider, F. B. (2011). Doctrine for cybersecurity. Daedalus, 140(4), 70-92. 
+- Multos. (s.f.). Multos GALU. Obtenido de https://www.multos.com/uploads/GALU.pdf 
+- National Geographic. (2018). This bird can predict the intensity of a hurricane season. https://www.nationalgeographic.com/environment/article/veery-thrush-bird-migration-predict-hurricane-season   
+- National Institute of Standards and Technology (NIST). (2023). Framework for Improving Critical Infrastructure Cybersecurity. Retrieved from https://www.nist.gov/cyberframework 
+- Nature Editorial. (2013). Flagship flop. Nature, 501(7465), 5-6.
+- Neurofuture.eu. (2014). Carta abierta sobre la gestión del HBP.
+- Newman, L. H. (2019). Equifax's massive 2017 data breach keeps getting worse. Wired. https://www.wired.com/story/equifax-breach-more-data-millions/ 
+- Newquist, H. P. (1994). The brain makers: Genius, ego, and greed in the quest for machines that think. Sams Publishing. 
+- Nguyen, T. N., Pham, V. H., & Hwang, S. O. (2022). An efficient framework for Android malware detection and classification based on deep learning techniques. IEEE Access, 10, 21263-21275. 
+- Nilsson, N. J. (2010). The quest for artificial intelligence: A history of ideas and achievements. Cambridge University Press. 
+- NIST (2012). Guide for Conducting Risk Assessments. SP 800-30 Rev. 1. DOI:10.6028/NIST.SP.800-30r1 
+- NIST IR 8286 Integrating Cybersecurity and Enterprise Risk Management (ERM) 
+- NIST IR 8286A Identifying and Estimating Cybersecurity Risk for Enterprise Risk Management 
+- NIST IR 8286B Prioritizing Cybersecurity Risk for Enterprise Risk Management 
+- NIST IR 8286C-upd1 Staging Cybersecurity Risks for Enterprise Risk Management and Governance Oversight 
+- NIST IR 8286D Using Business Impact Analysis to Inform Risk Prioritization and Response 
+- NIST SP 800-12 An Introduction to Information Security
+- NIST SP 800-160 Volume 1: Engineering Trustworthy Secure Systems
+- NIST SP 800-160, Volume 2: Developing Cyber-Resilient Systems: A Systems Security Engineering Approach 
+- NIST SP 800-161r1-upd1 Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations 
+- NIST SP 800-30 Guide for Conducting Risk Assessments
+- NIST SP 800-37 Risk Management Framework for Information Systems and Organizations 
+- NIST SP 800-39 Managing Information Security Risk Organization, Mission, and Information System View 
+- NIST SP 800-50r1 Building a Cybersecurity and Privacy Learning Program 
+- NIST SP 800-53 Security and Privacy Controls for Information Systems and Organizations 
+- NIST SP 800-53A Assessing Security and Privacy Controls in Information Systems and Organizations 
+- NIST SP 800-53B Control Baselines for Information Systems and Organizations 
+- NIST SP 800-55v1 Measurement Guide for Information Security Volume 1 — Identifying and Selecting Measures 
+- NIST SP 800-55v2 Measurement Guide for Information Security Volume 2 — Developing an Information Security Measurement Program 
+- NIST SP 800-61r3 Incident Response Recommendations and Considerations for Cybersecurity Risk Management 
+- NIST Special Publication 800-160 Vol. 2 (2021, actualizado 2024). “Developing Cyber Resilient Systems”. Guía técnica práctica. 
+- NIST. (2012). NIST Special Publication 800-30 Rev. 1, Guide for Conducting Risk Assessments. 
+- NIST. (2014). Framework for improving critical infrastructure cybersecurity (Version 1.0). Gaithersburg, MD: National Institute of Standards and Technology.  
+- NIST. (2023). Framework for Improving Critical Infrastructure Cybersecurity, Version 1.1. National Institute of Standards and Technology. 
+- NOAA Climate.gov. (2023). Weather forecasts versus climate outlooks: What’s the difference?. https://www.climate.gov/news-features/decision-makers-toolbox/weather-forecasts-versus-climate-outlooks-whats-difference   
+- Nobel Prize. (2021). The Nobel Prize in Physics 2021. NobelPrize.org. https://www.nobelprize.org/prizes/physics/2021/summary/[](https://ifa.uv.cl/premio-nobel-de-fisica-2021-para-syukuro-manabe-klaus-hasselmann-y-giorgio-parisi/) 
+- NordVPN. (2023). Nonlinearity definition – Glossary. https://nordvpn.com/cybersecurity/glossary/nonlinearity/   
+- Norman, D. A. (2013). The design of everyday things: Revised and expanded edition. Basic Books. 
+- NXP. (s.f.). NXP enables mobile ticketing. Obtenido de https://nxp-rfid.com/nxp-enables-mobile-ticketing-for-smart-mobile-devices/ 
+- OpenAI. (2025). Introducing ChatGPT-Gov. https://openai.com/global-affairs/introducing-chatgpt-gov 
+- Oracle. (s.f.). JavaCard Technology. Obtenido de http://www.oracle.com/technetwork/java/embedded/javacard/overview/index.html 
+- OSPT Alliance. (s.f.). Cipurse Solution. Obtenido de http://www.osptalliance.org/ 
+- Ostrom, E. (2015). Governing the Commons: The Evolution of Institutions for Collective Action. Cambridge University Press. 
+- OWASP. (2025). About OWASP. https://owasp.org/about/
+- Parisi, G. (1980). Towards a mean field theory for spin glasses. Physics Letters A, 78(3), 213-216.  
+- Parisi, G. (1999). Complex systems: A physicist’s viewpoint. Physica A: Statistical Mechanics and its Applications, 263(1-4), 557-564.  
+- Paul, C. (2023). Identificación y clasificación de activos. LinkedIn. https://linkedin.com 
+- Pauling, L. (1939). The nature of the chemical bond. Cornell University Press. 
+- Payment Card Industry Data Security Standard (PCI DSS) v4.0 (PCI DSS v4.0) 
+- People Management. (2023, January 10). Should a cybersecurity incident be a cause for disciplinary action? People Management. https://www.peoplemanagement.co.uk/article/1803078/cybersecurity-incident-cause-disciplinary 
+- Pérez Ríos, J. (2010). Stafford Beer’s Syntegration as a Renascence of the Ancient Greek Agora in Present-day Organizations. International Journal of Applied Systemic Studies, 3(2), 114-131. 
+- Pfleeger, S. L., & Caputo, D. D. (2012). Leveraging behavioral science to mitigate cybersecurity risk. Computers & Security. 
+- Pias C (2016) Cybernetics: the Macy Conferences 1946–1953: the complete transactions. Diaphanes, Zurich (ISBN: 9783037345986) 
+- Pickering, A. (2004). The science of the unknowable: Stafford Beer’s cybernetic informatics. Kybernetes, 33(3/4), 499–521.  
+- Pineda, O. K., Kim, H., & Gershenson, C. (2019). A novel antifragility measure based on satisfaction and its application to random and biological Boolean networks. Complexity, 2019:10. 
+- Piquer, J. M. (2022). Entrevista “Transmitiendo el primer paquete IP del Internet chileno a 30 años”. La Tercera. 
+- Ponemon Institute. (2022). Cost of a data breach report. IBM Security..
+- Porter, M. E. (1980). Competitive Strategy: Techniques for Analyzing Industries and Competitors. Free Press. 
+- Prey Project. (2025). Estadísticas de ciberseguridad que debes conocer. https://preyproject.com[](https://preyproject.com/es/blog/estadisticas-seguridad-informatica) 
+- Prigogine, I., & Stengers, I. (1984). Order out of chaos: Man’s new dialogue with nature. Bantam Books.   
+- Prigogine, I., & Stengers, I. (1997). The end of certainty: Time, chaos, and the new laws of nature. Free Press. 
+- Pritzker Architecture Prize. (2016). Alejandro Aravena: 2016 Laureate. Recuperado de https://www.pritzkerprize.com/laureates/2016 
+- Public Transport Victoria. (s.f.). Research an statistic on public transport. Obtenido de http://ptv.vic.gov.au/about-ptv/ptv-data-and-reports/research-and-statistics/ 
+- PwC. (2022). The effectiveness of asset identification and classification practices. 
+- PwC. (2024). Global digital trust insights survey 2024. PricewaterhouseCoopers. 
+- RedCiencia Panamá. (2000). Informe de actividades 1994-2000.
+- RedCLARA. (2020). Historia de la Red Nacional Académica y de Investigación de Argentina. 
+- RENATA. (2019). Informe anual de RENATA. Red Nacional Académica de Tecnología Avanzada, Colombia. 
+- Richards, J. (2021). Cyber-Diplomacy: Managing Foreign Policy in the Twenty-First Century. Cambridge University Press. 
+- Richardson, L. F. (2007). Weather prediction by numerical process. Cambridge University Press. (Original work published 1922). https://www.cambridge.org/core/books/weather-prediction-by-numerical-process/209AB84257409CF1BB624F97EC9CCA79   
+- Rid, T. (2022). Active Measures: The Secret History of Disinformation and Political Warfare. Profile Books. 
+- Rivera, C., & Johnson, A. (2023). Designing meaningful security metrics: Beyond compliance to effectiveness. Journal of Information Security Management, 16(3), 67-83. 
+- Rivera, J., Kim, S., & Taylor, M. (2023). NIST cybersecurity framework implementation: A longitudinal study of effectiveness. Journal of Cybersecurity, 9(1), tyad012. 
+- RNP. (2021). Historia de la Rede Nacional de Ensino e Pesquisa. Rede Nacional de Ensino e Pesquisa, Brasil. 
+- Rodríguez, A., & Smith, J. (2023). DevSecOps maturity and application security outcomes: Empirical findings from 200 development teams. IEEE Security & Privacy, 21(2), 12-21. 
+- Romanosky, S. (2019). Examining the costs and causes of cyber incidents. Journal of Cybersecurity, 2(2), 121-135. 
+- Rose, S., Borchert, O., Mitchell, S., & Connelly, S. (2020). Zero trust architecture (NIST Special Publication 800-207). National Institute of Standards and Technology. 
+- Rosenblueth A, Wiener N, Bigelow J (1943) Behavior, purpose and teleology. Philos Sci 10(1):18–24. https://doi.org/10.1086/286788 
+- Ross, J. W., & Weill, P. (2020). IT Savvy: What Top Executives Must Know to Go from Pain to Gain. Harvard Business Review Press. 
+- Ross, R., et al. (2023). “Systems Security Engineering: Cyber Resiliency Considerations”. NIST. Actualización relevante para 2025. 
+- Russell, A. (2024, September 30). AI and our next evolution. UC Davis Letters and Science Magazine. https://lettersandsciencemag.ucdavis.edu/feature/ai-and-our-next-evolution 
+- Russell, S. (2019). Human compatible: Artificial intelligence and the problem of control. Penguin. 
+- Russell, S. J., & Norvig, P. (2021). Artificial intelligence: A modern approach (4th ed.). Pearson. 
+- Sachdev, A., Bhansali, A., & Kumar, A. (2018). Self-healing systems—survey. International Journal on Data Science and Technology, 4(3), 57. 
+- Saint Leo University. (2025). Historia de la ciberseguridad. https://worldcampus.saintleo.edu/blog/historia-de-la-ciberseguridad 
+- Salles, A. et al. (2024). Desafíos epistémicos de los gemelos digitales. Revista Scio. 
+- SANS Institute. (2023). Security Awareness Report: Managing Human Risk. SANS Institute. 
+- Santa Fe Institute. (s.f.). Melanie Mitchell - Professor . https://www.santafe.edu/research/people/melanie-mitchell  
+- Santamaría-Bonfil, G., Fernández, N., & Gershenson, C. (2016). Measuring the complexity of continuous distributions. Entropy, 18(3):72.  
+- Sarbanes-Oxley Act of 2002 (Sarbanes-Oxley Act)
+- Sarker, I. H., Kayes, A. S. M., & Badsha, S. (2021). Machine learning for cyber security intrusion detection: Approaches, datasets, and comparative study. Journal of Network and Computer Applications, 174, 102890. 
+- Sauerwein, C., Sillaber, C., Mussmann, A., & Breu, R. (2017). Threat intelligence sharing platforms: An exploratory study of software vendors and research perspectives. Proceedings of the 13th International Conference on Wirtschaftsinformatik, 837-851. 
+- Sawyer, S. (2007). The Tao of Spycraft: Intelligence Theory and Practice in Traditional China. Westview Press. 
+- Scharmer, C. O. (2007). Theory U: Leading from the future as it emerges. Society for Organizational Learning.   
+- Scharmer, C. O. (2009). Theory U: Leading from the Future as It Emerges . Berrett-Koehler. 
+- Schein, E. H., & Schein, P. A. (2022). Organizational Culture and Leadership in Information Security. Wiley & Sons. 
+- Schneier, B. (2000). Secrets and lies: Digital security in a networked world. John Wiley & Sons. 
+- Schneier, B. (2003). Beyond fear: Thinking sensibly about security in an uncertain world. Copernicus Books. 
+- Schneier, B. (2012). Liars and outliers: Enabling the trust that society needs to thrive. John Wiley & Sons. 
+- Schneier, B. (2015). Data and Goliath: The hidden battles to collect your data and control your world. W.W. Norton & Company. 
+- Schneier, B. (2018). Click here to kill everybody: Security and survival in a hyper-connected world. W.W. Norton & Company. 
+- Schulze J., Pinkow F. (2020). Leadership for Organisational Adaptability: How Enabling Leaders Create Adaptive Space. http://dx.doi.org/10.3390/admsci10030037 
+- Schuster, P. (1996). Molecular insights into evolution of phenotypes. En Evolutionary Dynamics: Exploring the Interplay of Selection, Accident, Neutrality, and Function (pp. 123-165). Oxford University Press. 
+- Schwember H (1977) Cybernetics in government: experience with new tools for management in Chile 1971–1973. In: Concepts and tools of computer-assisted policy analysis. Birkhäuser, Basel, pp 79–138. https://doi.org/10.1007/978-3-0348-5570-9_3 
+- Scientific American. (2025). When did the term “computer virus” arise? https://www.scientificamerican.com/article/when-did-the-term-compute/ 
+- Secure Controls Framework 2025.1 (Secure Controls Framework 2025.1) 
+- Secureframe. (2024). 10 ataques cibernéticos recientes y lo que nos dicen sobre el futuro de la ciberseguridad. https://secureframe.com[](https://secureframe.com/es-es/blog/recent-cyber-attacks) 
+- Seeley, T. D. (2010). Honeybee democracy. Princeton University Press.
+- Senge, P. M. (1990). The Fifth Discipline: The Art and Practice of the Learning Organization . Doubleday. 
+- SEON. (2023). Informe global sobre ciberdelincuencia: países con mayor riesgo en 2023. https://seon.io[](https://seon.io/es/recursos/informe-global-sobre-ciberdelincuencia-que-paises-corren-mayor-riesgo/) 
+- Setola, R., Luiijf, E., & Theocharidou, M. (2016). Critical infrastructures, protection and resilience. In Managing the Complexity of Critical Infrastructures (pp. 1-18).  
+- Shannon, C. E. (1948). A mathematical theory of communication. Bell System Technical Journal, 27(3), 379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x   
+- Shannon, C. E. (1950). Programming a computer for playing chess. Philosophical Magazine. 
+- Shneiderman, B. (2020). Human-centered artificial intelligence: Reliable, safe & trustworthy. International Journal of Human-Computer Interaction, 36(6), 495-504. 
+- Shum, H., He, X., & Li, D. (2023). From language models to autonomous agents: The next frontier of AI. Communications of the ACM, 66(4), 56-64. 
+- Silver, D., Huang, A., Maddison, C. J., Guez, A., Sifre, L., Van Den Driessche, G., ... & Hassabis, D. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484-489. 
+- Singer, D. J., & de Weck, O. L. (2024). Dealing with uncertainty in cyberspace. Computers & Security, 144, 103994. https://doi.org/10.1016/j.cose.2024.103994 
+- Singer, P. W., & Friedman, A. (2014). Cybersecurity and Cyberwar: What Everyone Needs to Know. Oxford University Press. 
+- SmartCard Alliance. (s.f.). Co-Brande Multi-Application Contactless cards for Transit. Obtenido de http://www.smartcardalliance.org/resources/lib/Co-Branded_Multi-Application\_Contactless\_Cards\_WP.pdf 
+- SmartCard Alliance. (s.f.). Host Card Emulation. Obtenido de http://www.smartcardalliance.org/wp-content/uploads/HCE-101-WP-FINAL-081114-clean.pdf 
+- SmartCard Alliance. (s.f.). Smart Card Standards and Specefications. Obtenido de http://www.smartcardalliance.org/smart-cards-intro-standards/ 
+- SmartCard Alliance. (s.f.). SmartCard Alliance Main site. Obtenido de http://www.smartcardalliance.org/ 
+- SmartCard Alliance. (s.f.). Transit Payment System Security. Obtenido de http://www.smartcardalliance.org/resources/lib/Transit_Payment_System\_Security\_WP.pdf 
+- Snowden, D. J., & Boone, M. E. (2007). A leader’s framework for decision making. Harvard Business Review, 85(11), 68–76.  
+- Solé, R. V. (2003). Phase Transitions in Complex Networks. Princeton University Press. 
+- Solé, R. V. (2011). Phase Transitions. Princeton University Press
+- Solms, R. von, & Niekerk, J. van. (2013). From information security to cyber security. Computers & Security,  
+- Solvay Institutes. (s.f.). The Solvay Conferences on Physics. http://www.solvayinstitutes.be/html/solvayconference.html 
+- Sony. (s.f.). Sony FeliCa. Obtenido de http://www.sony.net/Products/felica/ 
+- Stacey, R. D. (1996). Complexity and creativity in organizations. Berrett-Koehler Publishers. 
+- Stapp, H. P. (2007). An interview with Ilya Prigogine. Interalia Magazine. https://www.interaliamag.org/blog/an-interview-with-ilya-prigogine/   
+- Statista. (2023). Number of Internet of Things (IoT) connected devices worldwide from 2019 to 2030. https://www.statista.com/statistics/1183457/iot-connected-devices-worldwide/ 
+- Stoneburner, G., Goguen, A., & Feringa, A. (2002). Risk management guide for information technology systems (NIST Special Publication 800-30). National Institute of Standards and Technology. https://csrc.nist.gov/publications/detail/sp/800-30/final 
+- Sun Tzu. (siglo V a.C./2000). El arte de la guerra (T. Cleary, Trad.). Edaf.
+- Superintendencia de Pensiones (2020). Sistema de gestión de seguridad y ciberseguridad de las Administradoras de Fondos de Pensiones. Norma de Carácter General N° 278. Disponible en: https://www.spensiones.cl/apps/GetFile.php?id=003&namefile=NCG-SP/NP0000278.pdf  
+- Taleb, N. N. (2007). The black swan: The impact of the highly improbable. Random House. 
+- Taleb, N. N. (2012). Antifragile: Things that gain from disorder. New York: Random House. 
+- Tapiador, F. J. (2021). Nobel de Física 2021: Syukuro Manabe, Klaus Hasselmann y Giorgio Parisi, los teóricos de los sistemas complejos. Salida de Emergencia. https://sdemergencia.com[](https://sdemergencia.com/2021/10/08/nobel-de-fisica-2021-syukuro-manabe-klaus-hasselmann-y-giorgio-parisi-los-teoricos-de-los-sistemas-complejos/) 
+- Tata Consultancy Services. (2023). Leveraging the Monte Carlo method to quantify cyber risks \[White paper\]. https://www.tcs.com/what-we-do/services/cybersecurity/white-paper/monte-carlo-method-quantify-cyber-risks 
+- Taylor, R., & Nguyen, A. (2024). Trust as competitive advantage: The role of cybersecurity in digital value creation. Harvard Business Review, 102(4), 63-71. 
+- Temple-Raston, D. (2021). A 'worst nightmare' cyberattack: The untold story of the SolarWinds hack. NPR. https://www.npr.org/2021/04/16/985439655/a-worst-nightmare-cyberattack-the-untold-story-of-the-solarwinds-hack 
+- Thaler, R. H. (2017). Misbehaving: The making of behavioral economics. W.W. Norton & Company. 
+- The age - Victoria. (s.f.). Fare evasion on Melbourne at lowest recorded level. Obtenido de http://www.theage.com.au/victoria/fare-evasion-on-melbourne-public-transport-at-lowest-recorded-level-20150102-12gty3.html 
+- The Conversation. (2021, October 6). My PhD supervisor just won the Nobel prize in physics – here’s how his research on complex systems changed science. https://theconversation.com/my-phd-supervisor-just-won-the-nobel-prize-in-physics-heres-how-his-research-on-complex-systems-changed-science-169297 
+- The Dramatic Cyberattack That Put Latin America on Alert Americas Quarterly 
+- The FAIR Institute. (s.f.). What is FAIR? https://www.fairinstitute.org/what-is-fair 
+- The OWASP Foundation (s. f.). OWASP Risk Rating Methodology. Disponible en: https://owasp.org/www-community/OWASP\_Risk\_Rating\_Methodology#  
+- The Political Cybersecurity Blindfold in Latin America Lawfare
+- The Uncertainty Project. (s.f.). Unraveling uncertainty and complexity. https://www.theuncertaintyproject.org/threads/unraveling-uncertainty-and-complexity 
+- Thompson, H., & Davies, R. (2023). Data-driven security awareness: Personalizing content to maximize impact. Computers & Security, 121, 53-71. 
+- Thompson, K., & Nakamura, Y. (2023). Formal cyber risk management processes and data breach outcomes: An empirical analysis. MIS Quarterly, 47(1), 379-402. 
+- Thompson, M. F., & Morris-King, J. R. (2018). An agent-based modeling framework for cybersecurity in mobile tactical networks. The Journal of Defense Modeling and Simulation, 15(2), 205-218. 
+- Thomson Reuters Regulatory Intelligence (TRRI) (2023). Cost of Compliance, Regulatory burden poses operational challenges for compliance. 
+- Tikkinen-Piri, C., Rohunen, A., & Markkula, J. (2018). EU General Data Protection Regulation: Changes and implications for personal data collecting companies. Computer Law & Security Review, 34(1), 134-153. 
+- Transport 2014 publics. (s.f.). Public transport Innovation. Obtenido de http://www.transportspublics-expo.com/sites/default/files/files/CP%20laur%C3%A9ats%20troph%C3%A9es\_en(2).pdf 
+- Tromp, J., & Farnebäck, G. (2007). Combinatorics of Go. Proceedings of the 5th International Conference on Computers and Games. 
+- Trust Services Criteria for Security, Availability, and Processing Integrity (Trust Services Criteria) 
+- Tuffley, C., & Steel, M. (2020). A Darwinian uncertainty principle. Systematic Biology, 69(3), 521-535. https://doi.org/10.1093/sysbio/syz060 
+- Turing, A. M. (1950). Computing machinery and intelligence. Mind, 59(236), 433-460. 
+- Turing, A. M. (1952). The chemical basis of morphogenesis. Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences, 237(641), 37-72. 
+- Uhl-Bien, M., & Marion, R. (2009). Complexity Leadership in Bureaucratic Forms of Organizing: A Meso Model. The Leadership Quarterly, 20, 631-650.  
+- UNAM. (2015). Historia de la Red UNAM. Universidad Nacional Autónoma de México. 
+- United Nations. (2020). Ciberseguridad. https://www.un.org[](https://www.un.org/counterterrorism/es/cybersecurity) 
+- Universidad de Chile. (1986). Primeros experimentos de conexión entre universidades chilenas. Departamento de Ciencias de la Computación. 
+- Universidad Nacional de Rosario. (n.d.). Identificación y análisis de controles de seguridad. https://duti.unr.edu.ar 
+- Universitat Politecnica de Catalunya. (s.f.). Estudio de sistemas de transporte. Obtenido de https://upcommons.upc.edu/bitstream/handle/2099.1/5960/04.pdf?sequence=6&isAllowed=y 
+- Université PSL. (s.f.). An introduction to the Solvay Conferences on Physics. https://explore.psl.eu/en/magazine/focus/introduction-solvay-conferences-physics 
+- University of Cambridge. (2023). Behavioral Economics in Cybersecurity. Cambridge Cybercrime Centre. 
+- US Department of transportation. (s.f.). The Public Transportation System security and emergency preparedness planning guide. Obtenido de http://www.fta.dot.gov/documents/PlanningGuide.pdf 
+- UV. (2010). Iniciativas FET Flagships. Oficina de Proyectos Europeos de la UV.  
+- vanEngelsdorp, D., Evans, J. D., Saegerman, C., Mullin, C., Haubruge, E., Nguyen, B. K., Frazier, M., Frazier, J., Cox-Foster, D., Chen, Y., Underwood, R., Tarpy, D. R., & Pettis, J. S. (2009). Colony collapse disorder: a descriptive study. PloS one, 4(8), e6481. 
+- Vapnik, V. (1995). The nature of statistical learning theory. Springer.
+- Varela, F. (1991). The Embodied Mind. Conexión entre conocimiento y resiliencia biológica. 
+- Vasilomanolakis, E., Karuppayah, S., Mühlhäuser, M., & Fischer, M. (2015). Taxonomy and survey of collaborative intrusion detection. ACM Computing Surveys, 47(4), 1-33. 
+- Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). Attention is all you need. Advances in neural information processing systems, 30. 
+- Vaswani, A., Shazeer, N., Parmar, N., Uszoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30,  
+- Verizon. (2023). Data Breach Investigations Report (DBIR). Verizon Enterprise Solutions. 
+- Verizon. (2024). 2024 data breach investigations report. Verizon Communications Inc. 
+- Viteri, C. (2024). Evaluación de controles de seguridad.
+- Von Foerster H. (2002) Last public appearance of Heinz von Foerster talking about Humberto Maturana. Ed. by California Mental Research Institute. https://www.youtube.com/watch?v=V6t9GUtIrqM. Accessed 20 Dec 2021. 
+- von Foerster, H. (1979). Cybernetics of cybernetics. In K. Krippendorff (Ed.), Communication and control in society (pp. 5–8). Gordon and Breach.   
+- von Frisch, K. (1967). The dance language and orientation of bees. Harvard University Press. 
+- Walker, B., Holling, C. S., Carpenter, S. R., & Kinzig, A. (2004). Resilience, adaptability and transformability in social–ecological systems. Ecology and Society, 9(2), 5. https://doi.org/10.5751/ES-00650-090205 
+- Walker, B., Holling, C. S., Carpenter, S. R., & Kinzig, A. (2004). Resilience, adaptability and transformability in social–ecological systems. Ecology and Society, 9(2), 5. 
+- Walker, J. (1998). The Viable System Model: A Guide for Co-Operatives and Federations. Syncho Ltd. 
+- Wang, J., Wang, Z., Li, J., & Feng, Z. (2023). Survey of technology in network security situation awareness. 
+- Wang, L., & Petersen, R. (2023). Phased implementation of security programs: Success patterns in resource-constrained environments. Information & Management, 60(5), 103709. 
+- Ware, W. H. (1970). Security Controls for Computer Systems (Reporte técnico R-609-1). RAND Corporation. https://www.rand.org/pubs/reports/R609-1.html 
+- Weick, K. E. (2001). Making sense of the organization. Blackwell Publishers. 
+- Weng, L. (2023). LLM Powered Autonomous Agents. \[En línea\] Disponible en: https://lilianweng.github.io/posts/2023-06-23-agent/ 
+- West, G. (2017). Scale: The Universal Laws of Growth, Innovation, Sustainability, and the Pace of Life in Organisms, Cities, Economies, and Companies . Penguin Press. 
+- Westerlund, M. (2019). The emergence of deepfake technology: A review. Technology Innovation Management Review, 9(11), 39-52. 
+- Westerman, G. (2019). Leading Digital: Turning Technology into Business Transformation. Harvard Business Review Press. 
+- What Latin America can teach us on resilient cybersecurity World Economic Forum 
+- Wickens, C. D. (2021). Attention and human performance: An integrative review for systems engineers. Journal of Cognitive Engineering and Decision Making. 
+- Widuliński P. (2023). Artificial Immune Systems in Local and Network Cybersecurity: An Overview of Intrusion Detection Strategies.  Faculty of Electronics and Computer Science, Koszalin University of Technology, Poland, ORCID: 0000-0001-7258-3522. 
+- Wiener, N. (1948). Cybernetics: Or control and communication in the animal and the machine. MIT  
+- Wiener, N., Rosenblueth, A., & Bigelow, J. (1943). Behavior, purpose and teleology. Philosophy of Science, 10(1), 18–24. https://doi.org/10.1086/286788 
+- Wikipedia. (2025a). ARPANET. https://es.wikipedia.org/wiki/ARPANET 
+- Wikipedia. (2025b). Equipo de Respuesta ante Emergencias Informáticas. https://es.wikipedia.org/wiki/Equipo_de_Respuesta_ante_Emergencias_Inform%C3%A1ticas 
+- Wikipedia. (s.f.). MIFARE Article. Obtenido de https://en.wikipedia.org/wiki/MIFARE 
+- Wilensky, U. (1999). NetLogo. http://ccl.northwestern.edu/netlogo/. Center for Connected Learning and Computer-Based Modeling, Northwestern University, Evanston, IL. 
+- Williamson, B., & García, M. (2024). Threat detection improvements through NIST CSF implementation: A quantitative analysis. Journal of Cybersecurity and Privacy, 4(2), 132-148. 
+- Wilson, C., & Ahmed, T. (2023). Measuring ROI of security awareness programs: Beyond phishing click rates. Computers in Human Behavior, 137, 107487. 
+- Wilson, E. O., & Hölldobler, B. (2009). The superorganism: the beauty, elegance, and strangeness of insect societies. WW Norton & Company. 
+- Wilson, M. (2013). Complexity, organization, and Stuart Kauffman’s The Origins of Order. Journal of Economic Behavior & Organization, 29(3), 249–258.  
+- Woods, D. W., & Sicker, D. (2021). Rethinking the liability framework for cybersecurity breaches: A cross-industry analysis and research agenda. Journal of Information Policy, 11, 394-427. 
+- Wooldridge, M. (2020). A brief history of artificial intelligence: what it is, where we are, and where we are going. Flatiron Books. 
+- World Economic Forum. (2023). Global Cybersecurity Outlook. World Economic Forum. 
+- World Economic Forum. (2024). Navigating cyber resilience in the age of emerging technologies: Collaborative solutions for complex challenges. https://www.weforum.org/publications/navigating-cyber-resilience-in-the-age-of-emerging-technologies-collaborative-solutions-for-complex-challenges/ 
+- World Economic Forum. (2024). Unpacking cyber resilience. https://www.weforum.org/publications/unpacking-cyber-resilience/ 
+- World Economic Forum. (2024, octubre). New report calls for global action to drive cyber resilience in the intelligent age \[Comunicado de prensa\]. https://www.weforum.org/press/2024/10/new-report-calls-for-global-action-to-drive-cyber-resilience-in-the-intelligent-age/ 
+- Yockey, H. P. (2005). Information theory, evolution, and the origin of life. Cambridge University Press. 
+- Zhang, B. (2022). Network Security Situation Prediction Model Based on EMD and ELPSO Optimized BiGRU Neural Network. https://doi.org/10.1155/2022/6031129. 
+- Zhang, Q., & Müller, H. (2023). Zero Trust architecture effectiveness: Empirical evidence from early adopters. ACM Transactions on Privacy and Security, 26(3), 1-28. 
+- Zhao, M., Grossklags, J., & Liu, P. (2015). An empirical study of web vulnerability discovery ecosystems. Proceedings of the 22nd ACM SIGSAC Conference on Computer and Communications Security, 1105-1117. 
+- Zimmermann, V., & Renaud, K. (2024). Nudge theory in cybersecurity education: A systematic review and framework. ACM Computing Surveys, 56(3), 1-34. 
+
+![Figura (pág. 402 del original)](assets/img/fig-030-p403.png){ loading=lazy }
+
+Humberto Maturana Romesín (1928 - 2021)
