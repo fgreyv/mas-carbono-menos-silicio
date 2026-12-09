@@ -5,6 +5,9 @@ description: "4. The Kolm3na model — Más Carbono, Menos Silicio (Notebook One
 
 # CHAPTER 4: THE KOLM3NA MODEL
 
+!!! tip "Kolm3na Atlas of Cyber Complexity"
+    Country-level KCRCI index on an interactive globe (NCSI, ITU GCI 2024, CISA KEV and Cloudflare): [open the Kolm3na Atlas](https://fgreyv.github.io/kolm3na-atlas/) (Spanish interface). A separate project of the 0rnitorrinco Labs informal lab.
+
 ## Cyber-resilient capacities
 
 The Kolm3na model has 7 phases, and for each I will suggest specific controls based on the standards mentioned (ISO 27001/27002, ISO 27005, ISO 22301, NIST CSF, CIS 20 Critical Security Controls, Secure Controls Framework - SCF), aligned with its agnostic, asset-based, multi-normative, and progressive approach. The controls are selected to reflect the objectives of each phase and to advance in maturity.

@@ -5,6 +5,9 @@ description: "4. Modelo Kolm3na — Más Carbono, Menos Silicio (Cuaderno uno), 
 
 # CAPITULO 4: MODELO KOLM3NA
 
+!!! tip "Atlas Kolm3na de Complejidad Cibernética"
+    Índice KCRCI por país en un globo interactivo (NCSI, ITU GCI 2024, CISA KEV y Cloudflare): [abrir el Atlas Kolm3na](https://fgreyv.github.io/kolm3na-atlas/). Proyecto aparte del laboratorio informal 0rnitorrinco Labs.
+
 ## Capacidades ciber resilientes
 
 El modelo Kolm3na tiene 7 fases, y para cada una sugeriré controles específicos basados en los estándares mencionados (ISO 27001/27002, ISO 27005, ISO 22301, NIST CSF, CIS 20 Critical Security Controls, Secure Controls Framework - SCF), alineados con su enfoque agnóstico, basado en activos, multinormativo y progresivo. Los controles se seleccionan para reflejar los objetivos de cada fase y avanzar en madurez. 
